@@ -1,55 +1,7 @@
 {
-  "updated_at": "2026-12-03 07:01",
-  "total": 8,
+  "updated_at": "2026-12-03 09:22",
+  "total": 7,
   "events": [
-    {
-      "nombre": "Los Angeles Clippers vs Minnesota Timberwolves",
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "hora": "2026-12-03T03:41:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Los Angeles Clippers",
-              "cuota": 2.47
-            },
-            {
-              "nombre": "Minnesota Timberwolves",
-              "cuota": 1.5
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Los Angeles Clippers +2.5",
-              "cuota": 1.86
-            },
-            {
-              "nombre": "Minnesota Timberwolves -2.5",
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 243.0",
-              "cuota": 1.86
-            },
-            {
-              "nombre": "Under 243.0",
-              "cuota": 1.88
-            }
-          ]
-        }
-      ]
-    },
     {
       "nombre": "Miami Heat vs Washington Wizards",
       "deporte": "Baloncesto",
@@ -66,7 +18,7 @@
             },
             {
               "nombre": "Washington Wizards",
-              "cuota": 4.51
+              "cuota": 4.4
             }
           ]
         },
@@ -75,11 +27,11 @@
           "selecciones": [
             {
               "nombre": "Miami Heat -10.5",
-              "cuota": 1.97
+              "cuota": 1.96
             },
             {
               "nombre": "Washington Wizards +10.5",
-              "cuota": 1.92
+              "cuota": 1.93
             }
           ]
         },
@@ -103,31 +55,44 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-04T01:10:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Chicago Bulls",
-              "cuota": 2.44
+              "cuota": 2.38
             },
             {
               "nombre": "Cleveland Cavaliers",
-              "cuota": 1.67
+              "cuota": 1.64
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Chicago Bulls",
-              "cuota": 2.5
+              "nombre": "Chicago Bulls +3.5",
+              "cuota": 1.96
             },
             {
-              "nombre": "Cleveland Cavaliers",
-              "cuota": 1.7
+              "nombre": "Cleveland Cavaliers -3.5",
+              "cuota": 1.93
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 238.0",
+              "cuota": 1.98
+            },
+            {
+              "nombre": "Under 238.0",
+              "cuota": 1.89
             }
           ]
         }
@@ -138,31 +103,44 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-04T03:10:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Portland Trail Blazers",
-              "cuota": 1.26
+              "cuota": 1.24
             },
             {
               "nombre": "Utah Jazz",
-              "cuota": 4.6
+              "cuota": 4.33
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Portland Trail Blazers",
-              "cuota": 1.28
+              "nombre": "Portland Trail Blazers -10.5",
+              "cuota": 1.96
             },
             {
-              "nombre": "Utah Jazz",
-              "cuota": 4.8
+              "nombre": "Utah Jazz +10.5",
+              "cuota": 1.93
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 224.5",
+              "cuota": 1.95
+            },
+            {
+              "nombre": "Under 224.5",
+              "cuota": 1.92
             }
           ]
         }
@@ -180,11 +158,11 @@
           "selecciones": [
             {
               "nombre": "Atlanta Hawks",
-              "cuota": 2.0
+              "cuota": 2.08
             },
             {
               "nombre": "Philadelphia 76ers",
-              "cuota": 1.8
+              "cuota": 1.74
             }
           ]
         },
@@ -193,11 +171,11 @@
           "selecciones": [
             {
               "nombre": "Atlanta Hawks",
-              "cuota": 2.26
+              "cuota": 2.36
             },
             {
               "nombre": "Philadelphia 76ers",
-              "cuota": 1.99
+              "cuota": 1.91
             }
           ]
         }
@@ -215,11 +193,11 @@
           "selecciones": [
             {
               "nombre": "Dallas Mavericks",
-              "cuota": 3.6
+              "cuota": 3.5
             },
             {
               "nombre": "San Antonio Spurs",
-              "cuota": 1.31
+              "cuota": 1.28
             }
           ]
         },
@@ -228,11 +206,11 @@
           "selecciones": [
             {
               "nombre": "Dallas Mavericks",
-              "cuota": 4.2
+              "cuota": 4.5
             },
             {
               "nombre": "San Antonio Spurs",
-              "cuota": 1.39
+              "cuota": 1.4
             }
           ]
         }
