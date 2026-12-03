@@ -1,6 +1,312 @@
 {
-  "updated_at": "2026-12-02 17:02",
-  "total": 0,
-  "events": [],
-  "error": "No se pudieron obtener eventos"
+  "updated_at": "2026-12-03 07:01",
+  "total": 8,
+  "events": [
+    {
+      "nombre": "Los Angeles Clippers vs Minnesota Timberwolves",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-03T03:41:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Los Angeles Clippers",
+              "cuota": 2.47
+            },
+            {
+              "nombre": "Minnesota Timberwolves",
+              "cuota": 1.5
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Los Angeles Clippers +2.5",
+              "cuota": 1.86
+            },
+            {
+              "nombre": "Minnesota Timberwolves -2.5",
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 243.0",
+              "cuota": 1.86
+            },
+            {
+              "nombre": "Under 243.0",
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Miami Heat vs Washington Wizards",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-04T00:40:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Miami Heat",
+              "cuota": 1.23
+            },
+            {
+              "nombre": "Washington Wizards",
+              "cuota": 4.51
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Miami Heat -10.5",
+              "cuota": 1.97
+            },
+            {
+              "nombre": "Washington Wizards +10.5",
+              "cuota": 1.92
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 230.5",
+              "cuota": 1.97
+            },
+            {
+              "nombre": "Under 230.5",
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Chicago Bulls vs Cleveland Cavaliers",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-04T01:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Chicago Bulls",
+              "cuota": 2.44
+            },
+            {
+              "nombre": "Cleveland Cavaliers",
+              "cuota": 1.67
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Chicago Bulls",
+              "cuota": 2.5
+            },
+            {
+              "nombre": "Cleveland Cavaliers",
+              "cuota": 1.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Portland Trail Blazers vs Utah Jazz",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-04T03:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Portland Trail Blazers",
+              "cuota": 1.26
+            },
+            {
+              "nombre": "Utah Jazz",
+              "cuota": 4.6
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Portland Trail Blazers",
+              "cuota": 1.28
+            },
+            {
+              "nombre": "Utah Jazz",
+              "cuota": 4.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Atlanta Hawks vs Philadelphia 76ers",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-05T00:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Atlanta Hawks",
+              "cuota": 2.0
+            },
+            {
+              "nombre": "Philadelphia 76ers",
+              "cuota": 1.8
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Atlanta Hawks",
+              "cuota": 2.26
+            },
+            {
+              "nombre": "Philadelphia 76ers",
+              "cuota": 1.99
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Dallas Mavericks vs San Antonio Spurs",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-05T02:40:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Dallas Mavericks",
+              "cuota": 3.6
+            },
+            {
+              "nombre": "San Antonio Spurs",
+              "cuota": 1.31
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Dallas Mavericks",
+              "cuota": 4.2
+            },
+            {
+              "nombre": "San Antonio Spurs",
+              "cuota": 1.39
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Detroit Pistons vs Boston Celtics",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-06T00:40:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Boston Celtics",
+              "cuota": 1.01
+            },
+            {
+              "nombre": "Detroit Pistons",
+              "cuota": 1.01
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Boston Celtics",
+              "cuota": 900.0
+            },
+            {
+              "nombre": "Detroit Pistons",
+              "cuota": 900.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Portland Trail Blazers vs Memphis Grizzlies",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-06T03:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Memphis Grizzlies",
+              "cuota": 2.62
+            },
+            {
+              "nombre": "Portland Trail Blazers",
+              "cuota": 1.54
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Memphis Grizzlies",
+              "cuota": 2.86
+            },
+            {
+              "nombre": "Portland Trail Blazers",
+              "cuota": 1.62
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
