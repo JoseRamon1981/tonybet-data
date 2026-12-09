@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 17:01",
-  "total": 6,
+  "updated_at": "2026-12-09 22:50",
+  "total": 8,
   "events": [
     {
       "nombre": "Charlotte Hornets vs New York Knicks",
@@ -14,11 +14,11 @@
           "selecciones": [
             {
               "nombre": "Charlotte Hornets",
-              "cuota": 2.9
+              "cuota": 2.5
             },
             {
               "nombre": "New York Knicks",
-              "cuota": 1.45
+              "cuota": 1.51
             }
           ]
         },
@@ -27,11 +27,46 @@
           "selecciones": [
             {
               "nombre": "Charlotte Hornets",
-              "cuota": 3.2
+              "cuota": 2.98
             },
             {
               "nombre": "New York Knicks",
-              "cuota": 1.53
+              "cuota": 1.67
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Orlando Magic vs Chicago Bulls",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-11T00:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Chicago Bulls",
+              "cuota": 3.85
+            },
+            {
+              "nombre": "Orlando Magic",
+              "cuota": 1.33
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Chicago Bulls",
+              "cuota": 4.1
+            },
+            {
+              "nombre": "Orlando Magic",
+              "cuota": 1.35
             }
           ]
         }
@@ -49,11 +84,11 @@
           "selecciones": [
             {
               "nombre": "Indiana Pacers",
-              "cuota": 1.53
+              "cuota": 1.5
             },
             {
               "nombre": "Washington Wizards",
-              "cuota": 2.62
+              "cuota": 2.58
             }
           ]
         },
@@ -62,11 +97,11 @@
           "selecciones": [
             {
               "nombre": "Indiana Pacers",
-              "cuota": 1.61
+              "cuota": 1.63
             },
             {
               "nombre": "Washington Wizards",
-              "cuota": 2.9
+              "cuota": 3.05
             }
           ]
         }
@@ -84,11 +119,11 @@
           "selecciones": [
             {
               "nombre": "Brooklyn Nets",
-              "cuota": 1.87
+              "cuota": 1.86
             },
             {
               "nombre": "New Orleans Pelicans",
-              "cuota": 1.96
+              "cuota": 1.98
             }
           ]
         },
@@ -97,11 +132,46 @@
           "selecciones": [
             {
               "nombre": "Brooklyn Nets",
-              "cuota": 2.06
+              "cuota": 2.04
             },
             {
               "nombre": "New Orleans Pelicans",
-              "cuota": 2.16
+              "cuota": 2.18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Milwaukee Bucks vs Toronto Raptors",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-11T01:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Milwaukee Bucks",
+              "cuota": 3.1
+            },
+            {
+              "nombre": "Toronto Raptors",
+              "cuota": 1.38
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Milwaukee Bucks",
+              "cuota": 7.4
+            },
+            {
+              "nombre": "Toronto Raptors",
+              "cuota": 1.47
             }
           ]
         }
@@ -123,7 +193,7 @@
             },
             {
               "nombre": "Phoenix Suns",
-              "cuota": 2.32
+              "cuota": 2.4
             }
           ]
         },
@@ -132,7 +202,7 @@
           "selecciones": [
             {
               "nombre": "Oklahoma City Thunder",
-              "cuota": 1.76
+              "cuota": 1.71
             },
             {
               "nombre": "Phoenix Suns",
@@ -154,11 +224,11 @@
           "selecciones": [
             {
               "nombre": "Houston Rockets",
-              "cuota": 1.25
+              "cuota": 1.27
             },
             {
               "nombre": "Los Angeles Clippers",
-              "cuota": 4.5
+              "cuota": 4.6
             }
           ]
         },
@@ -167,11 +237,11 @@
           "selecciones": [
             {
               "nombre": "Houston Rockets",
-              "cuota": 1.29
+              "cuota": 1.28
             },
             {
               "nombre": "Los Angeles Clippers",
-              "cuota": 4.9
+              "cuota": 4.8
             }
           ]
         }
@@ -193,7 +263,7 @@
             },
             {
               "nombre": "San Antonio Spurs",
-              "cuota": 1.66
+              "cuota": 1.67
             }
           ]
         },
@@ -202,11 +272,11 @@
           "selecciones": [
             {
               "nombre": "Boston Celtics",
-              "cuota": 2.52
+              "cuota": 2.5
             },
             {
               "nombre": "San Antonio Spurs",
-              "cuota": 1.83
+              "cuota": 1.84
             }
           ]
         }
