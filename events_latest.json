@@ -1,6 +1,216 @@
 {
-  "updated_at": "2026-12-09 07:02",
-  "total": 0,
-  "events": [],
-  "error": "No se pudieron obtener eventos"
+  "updated_at": "2026-12-09 17:01",
+  "total": 6,
+  "events": [
+    {
+      "nombre": "Charlotte Hornets vs New York Knicks",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-11T00:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Charlotte Hornets",
+              "cuota": 2.9
+            },
+            {
+              "nombre": "New York Knicks",
+              "cuota": 1.45
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Charlotte Hornets",
+              "cuota": 3.2
+            },
+            {
+              "nombre": "New York Knicks",
+              "cuota": 1.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Washington Wizards vs Indiana Pacers",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-11T00:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Indiana Pacers",
+              "cuota": 1.53
+            },
+            {
+              "nombre": "Washington Wizards",
+              "cuota": 2.62
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Indiana Pacers",
+              "cuota": 1.61
+            },
+            {
+              "nombre": "Washington Wizards",
+              "cuota": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Brooklyn Nets vs New Orleans Pelicans",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-11T00:40:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Brooklyn Nets",
+              "cuota": 1.87
+            },
+            {
+              "nombre": "New Orleans Pelicans",
+              "cuota": 1.96
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Brooklyn Nets",
+              "cuota": 2.06
+            },
+            {
+              "nombre": "New Orleans Pelicans",
+              "cuota": 2.16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Phoenix Suns vs Oklahoma City Thunder",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-11T02:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Oklahoma City Thunder",
+              "cuota": 1.67
+            },
+            {
+              "nombre": "Phoenix Suns",
+              "cuota": 2.32
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Oklahoma City Thunder",
+              "cuota": 1.76
+            },
+            {
+              "nombre": "Phoenix Suns",
+              "cuota": 2.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Los Angeles Clippers vs Houston Rockets",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-11T03:40:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Houston Rockets",
+              "cuota": 1.25
+            },
+            {
+              "nombre": "Los Angeles Clippers",
+              "cuota": 4.5
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Houston Rockets",
+              "cuota": 1.29
+            },
+            {
+              "nombre": "Los Angeles Clippers",
+              "cuota": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Boston Celtics vs San Antonio Spurs",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-12T01:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Boston Celtics",
+              "cuota": 2.2
+            },
+            {
+              "nombre": "San Antonio Spurs",
+              "cuota": 1.66
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Boston Celtics",
+              "cuota": 2.52
+            },
+            {
+              "nombre": "San Antonio Spurs",
+              "cuota": 1.83
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
