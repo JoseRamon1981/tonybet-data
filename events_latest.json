@@ -1,54 +1,6 @@
 {
-  "updated_at": "2026-12-11 17:01",
-  "total": 1,
-  "events": [
-    {
-      "nombre": "Boston Celtics vs San Antonio Spurs",
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "hora": "2026-12-12T01:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Boston Celtics",
-              "cuota": 2.15
-            },
-            {
-              "nombre": "San Antonio Spurs",
-              "cuota": 1.79
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Boston Celtics +2.0",
-              "cuota": 1.97
-            },
-            {
-              "nombre": "San Antonio Spurs -2.0",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 214.5",
-              "cuota": 2.01
-            },
-            {
-              "nombre": "Under 214.5",
-              "cuota": 1.88
-            }
-          ]
-        }
-      ]
-    }
-  ]
+  "updated_at": "2026-12-12 00:58",
+  "total": 0,
+  "events": [],
+  "error": "No se pudieron obtener eventos"
 }
