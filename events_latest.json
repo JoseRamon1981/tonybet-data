@@ -1,6 +1,390 @@
 {
-  "updated_at": "2026-12-12 00:58",
-  "total": 0,
-  "events": [],
-  "error": "No se pudieron obtener eventos"
+  "updated_at": "2026-12-12 07:01",
+  "total": 8,
+  "events": [
+    {
+      "nombre": "Memphis Grizzlies vs Milwaukee Bucks",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-12T22:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Memphis Grizzlies",
+              "cuota": 1.26
+            },
+            {
+              "nombre": "Milwaukee Bucks",
+              "cuota": 4.14
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Memphis Grizzlies -8.5",
+              "cuota": 1.88
+            },
+            {
+              "nombre": "Milwaukee Bucks +8.5",
+              "cuota": 2.02
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 227.5",
+              "cuota": 1.98
+            },
+            {
+              "nombre": "Under 227.5",
+              "cuota": 1.87
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Washington Wizards vs Charlotte Hornets",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-13T00:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Charlotte Hornets",
+              "cuota": 1.95
+            },
+            {
+              "nombre": "Washington Wizards",
+              "cuota": 1.93
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Charlotte Hornets +1.0",
+              "cuota": 1.91
+            },
+            {
+              "nombre": "Washington Wizards -1.0",
+              "cuota": 1.98
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 217.0",
+              "cuota": 1.96
+            },
+            {
+              "nombre": "Under 217.0",
+              "cuota": 1.89
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Philadelphia 76ers vs Orlando Magic",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-13T00:40:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Orlando Magic",
+              "cuota": 2.27
+            },
+            {
+              "nombre": "Philadelphia 76ers",
+              "cuota": 1.69
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Orlando Magic +3.5",
+              "cuota": 1.87
+            },
+            {
+              "nombre": "Philadelphia 76ers -3.5",
+              "cuota": 2.03
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 215.0",
+              "cuota": 1.92
+            },
+            {
+              "nombre": "Under 215.0",
+              "cuota": 1.93
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cleveland Cavaliers vs Golden State Warriors",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-13T01:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Cleveland Cavaliers",
+              "cuota": 1.66
+            },
+            {
+              "nombre": "Golden State Warriors",
+              "cuota": 2.34
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Cleveland Cavaliers -3.0",
+              "cuota": 1.88
+            },
+            {
+              "nombre": "Golden State Warriors +3.0",
+              "cuota": 2.01
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 234.0",
+              "cuota": 1.98
+            },
+            {
+              "nombre": "Under 234.0",
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Miami Heat vs New York Knicks",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-13T01:40:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Miami Heat",
+              "cuota": 1.76
+            },
+            {
+              "nombre": "New York Knicks",
+              "cuota": 2.16
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Miami Heat -2.5",
+              "cuota": 1.97
+            },
+            {
+              "nombre": "New York Knicks +2.5",
+              "cuota": 1.92
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 224.0",
+              "cuota": 2.0
+            },
+            {
+              "nombre": "Under 224.0",
+              "cuota": 1.86
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Phoenix Suns vs Minnesota Timberwolves",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-13T02:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Minnesota Timberwolves",
+              "cuota": 1.83
+            },
+            {
+              "nombre": "Phoenix Suns",
+              "cuota": 2.07
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Minnesota Timberwolves -2.0",
+              "cuota": 1.98
+            },
+            {
+              "nombre": "Phoenix Suns +2.0",
+              "cuota": 1.91
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 216.0",
+              "cuota": 1.91
+            },
+            {
+              "nombre": "Under 216.0",
+              "cuota": 1.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Utah Jazz vs Denver Nuggets",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-13T02:40:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Denver Nuggets",
+              "cuota": 1.47
+            },
+            {
+              "nombre": "Utah Jazz",
+              "cuota": 2.86
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Denver Nuggets -6.0",
+              "cuota": 2.01
+            },
+            {
+              "nombre": "Utah Jazz +6.0",
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 235.5",
+              "cuota": 1.92
+            },
+            {
+              "nombre": "Under 235.5",
+              "cuota": 1.93
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Portland Trail Blazers vs Atlanta Hawks",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-13T03:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Atlanta Hawks",
+              "cuota": 2.0
+            },
+            {
+              "nombre": "Portland Trail Blazers",
+              "cuota": 1.89
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Atlanta Hawks +1.5",
+              "cuota": 1.92
+            },
+            {
+              "nombre": "Portland Trail Blazers -1.5",
+              "cuota": 1.97
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 228.0",
+              "cuota": 1.97
+            },
+            {
+              "nombre": "Under 228.0",
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
