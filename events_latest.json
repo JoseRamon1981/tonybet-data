@@ -1,50 +1,37 @@
 {
-  "updated_at": "2026-12-14 07:01",
-  "total": 25,
+  "updated_at": "2026-12-14 17:01",
+  "total": 28,
   "events": [
     {
       "nombre": "Detroit Pistons vs Brooklyn Nets",
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T00:10:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Brooklyn Nets",
-              "cuota": 3.65
+              "cuota": 3.8
             },
             {
               "nombre": "Detroit Pistons",
-              "cuota": 1.31
+              "cuota": 1.33
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Brooklyn Nets +8.5",
-              "cuota": 1.91
+              "nombre": "Brooklyn Nets",
+              "cuota": 4.1
             },
             {
-              "nombre": "Detroit Pistons -8.5",
-              "cuota": 1.98
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 212.5",
-              "cuota": 1.94
-            },
-            {
-              "nombre": "Under 212.5",
-              "cuota": 1.93
+              "nombre": "Detroit Pistons",
+              "cuota": 1.36
             }
           ]
         }
@@ -55,44 +42,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T00:10:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Charlotte Hornets",
-              "cuota": 2.03
+              "cuota": 2.02
             },
             {
               "nombre": "Toronto Raptors",
-              "cuota": 1.86
+              "cuota": 1.95
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Charlotte Hornets +1.5",
-              "cuota": 1.95
+              "nombre": "Charlotte Hornets",
+              "cuota": 2.06
             },
             {
-              "nombre": "Toronto Raptors -1.5",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 210.5",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "Under 210.5",
-              "cuota": 1.95
+              "nombre": "Toronto Raptors",
+              "cuota": 1.99
             }
           ]
         }
@@ -103,44 +77,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T00:10:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Orlando Magic",
-              "cuota": 2.21
+              "cuota": 2.16
             },
             {
               "nombre": "Philadelphia 76ers",
-              "cuota": 1.74
+              "cuota": 1.83
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Orlando Magic +2.5",
-              "cuota": 1.93
+              "nombre": "Orlando Magic",
+              "cuota": 2.22
             },
             {
-              "nombre": "Philadelphia 76ers -2.5",
-              "cuota": 1.95
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 209.5",
-              "cuota": 1.86
-            },
-            {
-              "nombre": "Under 209.5",
-              "cuota": 2.01
+              "nombre": "Philadelphia 76ers",
+              "cuota": 1.87
             }
           ]
         }
@@ -151,44 +112,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T00:40:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Boston Celtics",
-              "cuota": 1.23
+              "cuota": 1.29
             },
             {
               "nombre": "Washington Wizards",
-              "cuota": 4.49
+              "cuota": 4.2
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Boston Celtics -10.5",
-              "cuota": 1.94
+              "nombre": "Boston Celtics",
+              "cuota": 1.31
             },
             {
-              "nombre": "Washington Wizards +10.5",
-              "cuota": 1.94
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 213.5",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "Under 213.5",
-              "cuota": 1.95
+              "nombre": "Washington Wizards",
+              "cuota": 4.5
             }
           ]
         }
@@ -199,44 +147,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T01:10:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Chicago Bulls",
-              "cuota": 3.4
+              "cuota": 3.75
             },
             {
               "nombre": "Miami Heat",
-              "cuota": 1.35
+              "cuota": 1.34
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Chicago Bulls +7.5",
-              "cuota": 1.93
+              "nombre": "Chicago Bulls",
+              "cuota": 3.95
             },
             {
-              "nombre": "Miami Heat -7.5",
-              "cuota": 1.95
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 234.5",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "Under 234.5",
-              "cuota": 1.95
+              "nombre": "Miami Heat",
+              "cuota": 1.36
             }
           ]
         }
@@ -247,44 +182,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T01:10:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Dallas Mavericks",
-              "cuota": 1.34
+              "cuota": 1.35
             },
             {
               "nombre": "Milwaukee Bucks",
-              "cuota": 3.44
+              "cuota": 3.65
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Dallas Mavericks -7.5",
-              "cuota": 1.93
+              "nombre": "Dallas Mavericks",
+              "cuota": 1.38
             },
             {
-              "nombre": "Milwaukee Bucks +7.5",
-              "cuota": 1.96
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 231.5",
-              "cuota": 1.88
-            },
-            {
-              "nombre": "Under 231.5",
-              "cuota": 1.99
+              "nombre": "Milwaukee Bucks",
+              "cuota": 3.9
             }
           ]
         }
@@ -295,44 +217,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T01:10:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Golden State Warriors",
-              "cuota": 1.88
+              "cuota": 1.93
             },
             {
               "nombre": "Memphis Grizzlies",
-              "cuota": 2.02
+              "cuota": 2.04
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Golden State Warriors -1.5",
-              "cuota": 1.96
+              "nombre": "Golden State Warriors",
+              "cuota": 1.97
             },
             {
-              "nombre": "Memphis Grizzlies +1.5",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 223.5",
-              "cuota": 1.95
-            },
-            {
-              "nombre": "Under 223.5",
-              "cuota": 1.92
+              "nombre": "Memphis Grizzlies",
+              "cuota": 2.08
             }
           ]
         }
@@ -343,44 +252,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T01:40:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Houston Rockets",
-              "cuota": 1.55
+              "cuota": 1.62
             },
             {
               "nombre": "New York Knicks",
-              "cuota": 2.6
+              "cuota": 2.54
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Houston Rockets -4.5",
-              "cuota": 1.93
+              "nombre": "Houston Rockets",
+              "cuota": 1.65
             },
             {
-              "nombre": "New York Knicks +4.5",
-              "cuota": 1.95
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 212.5",
-              "cuota": 1.9
-            },
-            {
-              "nombre": "Under 212.5",
-              "cuota": 1.97
+              "nombre": "New York Knicks",
+              "cuota": 2.62
             }
           ]
         }
@@ -391,44 +287,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T02:10:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Atlanta Hawks",
-              "cuota": 2.18
+              "cuota": 2.1
             },
             {
               "nombre": "Phoenix Suns",
-              "cuota": 1.75
+              "cuota": 1.89
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Atlanta Hawks +2.5",
-              "cuota": 1.91
+              "nombre": "Atlanta Hawks",
+              "cuota": 2.12
             },
             {
-              "nombre": "Phoenix Suns -2.5",
-              "cuota": 1.98
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 222.5",
-              "cuota": 1.91
-            },
-            {
-              "nombre": "Under 222.5",
-              "cuota": 1.96
+              "nombre": "Phoenix Suns",
+              "cuota": 1.9
             }
           ]
         }
@@ -439,44 +322,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T02:10:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Minnesota Timberwolves",
-              "cuota": 1.49
+              "cuota": 1.55
             },
             {
               "nombre": "Utah Jazz",
-              "cuota": 2.76
+              "cuota": 2.74
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Minnesota Timberwolves -5.0",
-              "cuota": 1.93
+              "nombre": "Minnesota Timberwolves",
+              "cuota": 1.57
             },
             {
-              "nombre": "Utah Jazz +5.0",
-              "cuota": 1.96
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 223.5",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "Under 223.5",
-              "cuota": 1.95
+              "nombre": "Utah Jazz",
+              "cuota": 2.8
             }
           ]
         }
@@ -487,44 +357,31 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-15T03:10:00Z",
-      "bookmaker": "Pinnacle",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Los Angeles Lakers",
-              "cuota": 1.38
+              "cuota": 1.4
             },
             {
               "nombre": "New Orleans Pelicans",
-              "cuota": 3.23
+              "cuota": 3.45
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Los Angeles Lakers -6.5",
-              "cuota": 1.89
+              "nombre": "Los Angeles Lakers",
+              "cuota": 1.41
             },
             {
-              "nombre": "New Orleans Pelicans +6.5",
-              "cuota": 2.0
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 228.5",
-              "cuota": 1.96
-            },
-            {
-              "nombre": "Under 228.5",
-              "cuota": 1.91
+              "nombre": "New Orleans Pelicans",
+              "cuota": 3.55
             }
           ]
         }
@@ -542,11 +399,11 @@
           "selecciones": [
             {
               "nombre": "Maccabi Tel Aviv",
-              "cuota": 1.78
+              "cuota": 1.8
             },
             {
               "nombre": "Žalgiris",
-              "cuota": 1.72
+              "cuota": 2.04
             }
           ]
         },
@@ -555,11 +412,11 @@
           "selecciones": [
             {
               "nombre": "Maccabi Tel Aviv",
-              "cuota": 2.4
+              "cuota": 1.95
             },
             {
               "nombre": "Žalgiris",
-              "cuota": 2.3
+              "cuota": 2.24
             }
           ]
         }
@@ -577,11 +434,11 @@
           "selecciones": [
             {
               "nombre": "Anadolu Efes",
-              "cuota": 1.03
+              "cuota": 1.15
             },
             {
               "nombre": "KK Partizan NIS",
-              "cuota": 1.13
+              "cuota": 1.15
             }
           ]
         },
@@ -590,11 +447,11 @@
           "selecciones": [
             {
               "nombre": "Anadolu Efes",
-              "cuota": 8.8
+              "cuota": 7.8
             },
             {
               "nombre": "KK Partizan NIS",
-              "cuota": 36.0
+              "cuota": 7.8
             }
           ]
         }
@@ -647,11 +504,11 @@
           "selecciones": [
             {
               "nombre": "ASVEL Lyon Villeurbanne",
-              "cuota": 2.9
+              "cuota": 4.3
             },
             {
               "nombre": "Virtus Segafredo Bologna",
-              "cuota": 1.01
+              "cuota": 1.22
             }
           ]
         },
@@ -660,11 +517,11 @@
           "selecciones": [
             {
               "nombre": "ASVEL Lyon Villeurbanne",
-              "cuota": 900.0
+              "cuota": 5.5
             },
             {
               "nombre": "Virtus Segafredo Bologna",
-              "cuota": 1.47
+              "cuota": 1.3
             }
           ]
         }
@@ -682,11 +539,11 @@
           "selecciones": [
             {
               "nombre": "Dubai Basketball",
-              "cuota": 2.42
+              "cuota": 2.44
             },
             {
               "nombre": "Valencia Basket",
-              "cuota": 1.01
+              "cuota": 1.51
             }
           ]
         },
@@ -695,11 +552,11 @@
           "selecciones": [
             {
               "nombre": "Dubai Basketball",
-              "cuota": 900.0
+              "cuota": 2.96
             },
             {
               "nombre": "Valencia Basket",
-              "cuota": 1.7
+              "cuota": 1.69
             }
           ]
         }
@@ -717,11 +574,11 @@
           "selecciones": [
             {
               "nombre": "FC Bayern München",
-              "cuota": 1.13
+              "cuota": 8.4
             },
             {
               "nombre": "Real Madrid",
-              "cuota": 1.11
+              "cuota": 1.08
             }
           ]
         },
@@ -730,11 +587,11 @@
           "selecciones": [
             {
               "nombre": "FC Bayern München",
-              "cuota": 900.0
+              "cuota": 12.5
             },
             {
               "nombre": "Real Madrid",
-              "cuota": 1.18
+              "cuota": 1.14
             }
           ]
         }
@@ -752,11 +609,11 @@
           "selecciones": [
             {
               "nombre": "Olympiacos",
-              "cuota": 1.54
+              "cuota": 1.83
             },
             {
               "nombre": "Paris Basketball",
-              "cuota": 1.87
+              "cuota": 2.0
             }
           ]
         },
@@ -765,11 +622,11 @@
           "selecciones": [
             {
               "nombre": "Olympiacos",
-              "cuota": 2.16
+              "cuota": 2.0
             },
             {
               "nombre": "Paris Basketball",
-              "cuota": 3.2
+              "cuota": 2.2
             }
           ]
         }
@@ -791,7 +648,7 @@
             },
             {
               "nombre": "Pallacanestro Olimpia Milano",
-              "cuota": 1.01
+              "cuota": 1.04
             }
           ]
         },
@@ -800,7 +657,7 @@
           "selecciones": [
             {
               "nombre": "Beşiktaş J.K.",
-              "cuota": 900.0
+              "cuota": 26.0
             },
             {
               "nombre": "Pallacanestro Olimpia Milano",
@@ -822,7 +679,7 @@
           "selecciones": [
             {
               "nombre": "KK Crvena zvezda",
-              "cuota": 3.55
+              "cuota": 3.9
             },
             {
               "nombre": "Panathinaikos",
@@ -839,7 +696,7 @@
             },
             {
               "nombre": "Panathinaikos",
-              "cuota": 1.39
+              "cuota": 1.34
             }
           ]
         }
@@ -875,6 +732,98 @@
             {
               "nombre": "Saski Baskonia",
               "cuota": 900.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Hapoel Tel Aviv vs Žalgiris",
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "hora": "2026-12-17T18:00:00Z",
+      "bookmaker": "William Hill",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Hapoel Tel Aviv",
+              "cuota": 1.8
+            },
+            {
+              "nombre": "Žalgiris",
+              "cuota": 1.95
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Hapoel Tel Aviv -1.5",
+              "cuota": 1.91
+            },
+            {
+              "nombre": "Žalgiris +1.5",
+              "cuota": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "ASVEL Lyon Villeurbanne vs Dubai Basketball",
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "hora": "2026-12-17T19:00:00Z",
+      "bookmaker": "William Hill",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "ASVEL Lyon Villeurbanne",
+              "cuota": 2.4
+            },
+            {
+              "nombre": "Dubai Basketball",
+              "cuota": 1.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Fenerbahce SK vs Maccabi Tel Aviv",
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "hora": "2026-12-17T19:00:00Z",
+      "bookmaker": "William Hill",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Fenerbahce SK",
+              "cuota": 1.1
+            },
+            {
+              "nombre": "Maccabi Tel Aviv",
+              "cuota": 6.5
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Fenerbahce SK -12.5",
+              "cuota": 1.85
+            },
+            {
+              "nombre": "Maccabi Tel Aviv +12.5",
+              "cuota": 1.85
             }
           ]
         }
@@ -966,7 +915,7 @@
             },
             {
               "nombre": "Panathinaikos",
-              "cuota": 1.01
+              "cuota": 1.37
             }
           ]
         },
@@ -975,7 +924,7 @@
           "selecciones": [
             {
               "nombre": "FC Bayern München",
-              "cuota": 900.0
+              "cuota": 3.65
             },
             {
               "nombre": "Panathinaikos",
