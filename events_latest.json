@@ -1,59 +1,24 @@
 {
-  "updated_at": "2026-12-13 23:21",
-  "total": 20,
+  "updated_at": "2026-12-14 07:01",
+  "total": 25,
   "events": [
     {
-      "nombre": "Brooklyn Nets vs Boston Celtics",
+      "nombre": "Detroit Pistons vs Brooklyn Nets",
       "deporte": "Baloncesto",
       "competicion": "NBA",
-      "hora": "2026-12-13T20:10:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Boston Celtics",
-              "cuota": 1.1
-            },
-            {
-              "nombre": "Brooklyn Nets",
-              "cuota": 10.0
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "Boston Celtics",
-              "cuota": 1.11
-            },
-            {
-              "nombre": "Brooklyn Nets",
-              "cuota": 10.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Oklahoma City Thunder vs Toronto Raptors",
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "hora": "2026-12-13T20:42:00Z",
+      "hora": "2026-12-15T00:10:00Z",
       "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
-              "nombre": "Oklahoma City Thunder",
-              "cuota": 1.38
+              "nombre": "Brooklyn Nets",
+              "cuota": 3.65
             },
             {
-              "nombre": "Toronto Raptors",
-              "cuota": 3.0
+              "nombre": "Detroit Pistons",
+              "cuota": 1.31
             }
           ]
         },
@@ -61,11 +26,59 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Oklahoma City Thunder -5.5",
-              "cuota": 1.86
+              "nombre": "Brooklyn Nets +8.5",
+              "cuota": 1.91
             },
             {
-              "nombre": "Toronto Raptors +5.5",
+              "nombre": "Detroit Pistons -8.5",
+              "cuota": 1.98
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 212.5",
+              "cuota": 1.94
+            },
+            {
+              "nombre": "Under 212.5",
+              "cuota": 1.93
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Charlotte Hornets vs Toronto Raptors",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-15T00:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Charlotte Hornets",
+              "cuota": 2.03
+            },
+            {
+              "nombre": "Toronto Raptors",
+              "cuota": 1.86
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Charlotte Hornets +1.5",
+              "cuota": 1.95
+            },
+            {
+              "nombre": "Toronto Raptors -1.5",
               "cuota": 1.93
             }
           ]
@@ -74,155 +87,11 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 227.5",
+              "nombre": "Over 210.5",
               "cuota": 1.92
             },
             {
-              "nombre": "Under 227.5",
-              "cuota": 1.86
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Indiana Pacers vs Detroit Pistons",
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "hora": "2026-12-13T22:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Detroit Pistons",
-              "cuota": 1.85
-            },
-            {
-              "nombre": "Indiana Pacers",
-              "cuota": 2.07
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Detroit Pistons -1.0",
-              "cuota": 1.89
-            },
-            {
-              "nombre": "Indiana Pacers +1.0",
-              "cuota": 2.02
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 216.0",
-              "cuota": 1.91
-            },
-            {
-              "nombre": "Under 216.0",
-              "cuota": 1.98
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Chicago Bulls vs Houston Rockets",
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "hora": "2026-12-13T23:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Chicago Bulls",
-              "cuota": 4.15
-            },
-            {
-              "nombre": "Houston Rockets",
-              "cuota": 1.27
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Chicago Bulls +10.5",
-              "cuota": 1.89
-            },
-            {
-              "nombre": "Houston Rockets -10.5",
-              "cuota": 2.02
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 227.0",
-              "cuota": 1.88
-            },
-            {
-              "nombre": "Under 227.0",
-              "cuota": 2.01
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "San Antonio Spurs vs Los Angeles Clippers",
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "hora": "2026-12-14T00:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Los Angeles Clippers",
-              "cuota": 2.93
-            },
-            {
-              "nombre": "San Antonio Spurs",
-              "cuota": 1.45
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Los Angeles Clippers +6.5",
-              "cuota": 1.88
-            },
-            {
-              "nombre": "San Antonio Spurs -6.5",
-              "cuota": 2.01
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 220.5",
-              "cuota": 1.9
-            },
-            {
-              "nombre": "Under 220.5",
+              "nombre": "Under 210.5",
               "cuota": 1.95
             }
           ]
@@ -230,22 +99,22 @@
       ]
     },
     {
-      "nombre": "Sacramento Kings vs New Orleans Pelicans",
+      "nombre": "Orlando Magic vs Philadelphia 76ers",
       "deporte": "Baloncesto",
       "competicion": "NBA",
-      "hora": "2026-12-14T02:10:00Z",
+      "hora": "2026-12-15T00:10:00Z",
       "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
-              "nombre": "New Orleans Pelicans",
-              "cuota": 1.55
+              "nombre": "Orlando Magic",
+              "cuota": 2.21
             },
             {
-              "nombre": "Sacramento Kings",
-              "cuota": 2.58
+              "nombre": "Philadelphia 76ers",
+              "cuota": 1.74
             }
           ]
         },
@@ -253,12 +122,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "New Orleans Pelicans -4.5",
-              "cuota": 1.9
+              "nombre": "Orlando Magic +2.5",
+              "cuota": 1.93
             },
             {
-              "nombre": "Sacramento Kings +4.5",
-              "cuota": 1.99
+              "nombre": "Philadelphia 76ers -2.5",
+              "cuota": 1.95
             }
           ]
         },
@@ -266,11 +135,395 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 230.0",
+              "nombre": "Over 209.5",
+              "cuota": 1.86
+            },
+            {
+              "nombre": "Under 209.5",
+              "cuota": 2.01
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Boston Celtics vs Washington Wizards",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-15T00:40:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Boston Celtics",
+              "cuota": 1.23
+            },
+            {
+              "nombre": "Washington Wizards",
+              "cuota": 4.49
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Boston Celtics -10.5",
+              "cuota": 1.94
+            },
+            {
+              "nombre": "Washington Wizards +10.5",
+              "cuota": 1.94
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 213.5",
+              "cuota": 1.92
+            },
+            {
+              "nombre": "Under 213.5",
+              "cuota": 1.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Chicago Bulls vs Miami Heat",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-15T01:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Chicago Bulls",
+              "cuota": 3.4
+            },
+            {
+              "nombre": "Miami Heat",
+              "cuota": 1.35
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Chicago Bulls +7.5",
+              "cuota": 1.93
+            },
+            {
+              "nombre": "Miami Heat -7.5",
+              "cuota": 1.95
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 234.5",
+              "cuota": 1.92
+            },
+            {
+              "nombre": "Under 234.5",
+              "cuota": 1.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Dallas Mavericks vs Milwaukee Bucks",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-15T01:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Dallas Mavericks",
+              "cuota": 1.34
+            },
+            {
+              "nombre": "Milwaukee Bucks",
+              "cuota": 3.44
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Dallas Mavericks -7.5",
+              "cuota": 1.93
+            },
+            {
+              "nombre": "Milwaukee Bucks +7.5",
+              "cuota": 1.96
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 231.5",
+              "cuota": 1.88
+            },
+            {
+              "nombre": "Under 231.5",
+              "cuota": 1.99
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Memphis Grizzlies vs Golden State Warriors",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-15T01:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Golden State Warriors",
+              "cuota": 1.88
+            },
+            {
+              "nombre": "Memphis Grizzlies",
+              "cuota": 2.02
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Golden State Warriors -1.5",
               "cuota": 1.96
             },
             {
-              "nombre": "Under 230.0",
+              "nombre": "Memphis Grizzlies +1.5",
+              "cuota": 1.93
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 223.5",
+              "cuota": 1.95
+            },
+            {
+              "nombre": "Under 223.5",
+              "cuota": 1.92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Houston Rockets vs New York Knicks",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-15T01:40:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Houston Rockets",
+              "cuota": 1.55
+            },
+            {
+              "nombre": "New York Knicks",
+              "cuota": 2.6
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Houston Rockets -4.5",
+              "cuota": 1.93
+            },
+            {
+              "nombre": "New York Knicks +4.5",
+              "cuota": 1.95
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 212.5",
+              "cuota": 1.9
+            },
+            {
+              "nombre": "Under 212.5",
+              "cuota": 1.97
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Phoenix Suns vs Atlanta Hawks",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-15T02:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Atlanta Hawks",
+              "cuota": 2.18
+            },
+            {
+              "nombre": "Phoenix Suns",
+              "cuota": 1.75
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Atlanta Hawks +2.5",
+              "cuota": 1.91
+            },
+            {
+              "nombre": "Phoenix Suns -2.5",
+              "cuota": 1.98
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 222.5",
+              "cuota": 1.91
+            },
+            {
+              "nombre": "Under 222.5",
+              "cuota": 1.96
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Utah Jazz vs Minnesota Timberwolves",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-15T02:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Minnesota Timberwolves",
+              "cuota": 1.49
+            },
+            {
+              "nombre": "Utah Jazz",
+              "cuota": 2.76
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Minnesota Timberwolves -5.0",
+              "cuota": 1.93
+            },
+            {
+              "nombre": "Utah Jazz +5.0",
+              "cuota": 1.96
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 223.5",
+              "cuota": 1.92
+            },
+            {
+              "nombre": "Under 223.5",
+              "cuota": 1.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Los Angeles Lakers vs New Orleans Pelicans",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2026-12-15T03:10:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Los Angeles Lakers",
+              "cuota": 1.38
+            },
+            {
+              "nombre": "New Orleans Pelicans",
+              "cuota": 3.23
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Los Angeles Lakers -6.5",
+              "cuota": 1.89
+            },
+            {
+              "nombre": "New Orleans Pelicans +6.5",
+              "cuota": 2.0
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 228.5",
+              "cuota": 1.96
+            },
+            {
+              "nombre": "Under 228.5",
               "cuota": 1.91
             }
           ]
@@ -302,7 +555,7 @@
           "selecciones": [
             {
               "nombre": "Maccabi Tel Aviv",
-              "cuota": 110.0
+              "cuota": 2.4
             },
             {
               "nombre": "Žalgiris",
@@ -481,7 +734,7 @@
             },
             {
               "nombre": "Real Madrid",
-              "cuota": 1.19
+              "cuota": 1.18
             }
           ]
         }
@@ -503,7 +756,7 @@
             },
             {
               "nombre": "Paris Basketball",
-              "cuota": 1.3
+              "cuota": 1.87
             }
           ]
         },
@@ -512,7 +765,7 @@
           "selecciones": [
             {
               "nombre": "Olympiacos",
-              "cuota": 4.4
+              "cuota": 2.16
             },
             {
               "nombre": "Paris Basketball",
@@ -573,7 +826,7 @@
             },
             {
               "nombre": "Panathinaikos",
-              "cuota": 1.01
+              "cuota": 1.04
             }
           ]
         },
@@ -582,7 +835,7 @@
           "selecciones": [
             {
               "nombre": "KK Crvena zvezda",
-              "cuota": 900.0
+              "cuota": 26.0
             },
             {
               "nombre": "Panathinaikos",
@@ -617,7 +870,7 @@
           "selecciones": [
             {
               "nombre": "FC Barcelona Bàsquet",
-              "cuota": 1.88
+              "cuota": 900.0
             },
             {
               "nombre": "Saski Baskonia",
@@ -667,31 +920,31 @@
       "deporte": "Baloncesto",
       "competicion": "Euroliga",
       "hora": "2026-12-18T17:30:00Z",
-      "bookmaker": "William Hill",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Anadolu Efes",
-              "cuota": 1.62
+              "cuota": 1.01
             },
             {
               "nombre": "Pallacanestro Olimpia Milano",
-              "cuota": 2.25
+              "cuota": 1.01
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "Anadolu Efes -3.5",
-              "cuota": 1.91
+              "nombre": "Anadolu Efes",
+              "cuota": 900.0
             },
             {
-              "nombre": "Pallacanestro Olimpia Milano +3.5",
-              "cuota": 1.8
+              "nombre": "Pallacanestro Olimpia Milano",
+              "cuota": 900.0
             }
           ]
         }
@@ -702,31 +955,31 @@
       "deporte": "Baloncesto",
       "competicion": "Euroliga",
       "hora": "2026-12-18T19:00:00Z",
-      "bookmaker": "William Hill",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "FC Bayern München",
-              "cuota": 3.0
+              "cuota": 1.01
             },
             {
               "nombre": "Panathinaikos",
-              "cuota": 1.36
+              "cuota": 1.01
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "FC Bayern München +6.5",
-              "cuota": 1.85
+              "nombre": "FC Bayern München",
+              "cuota": 900.0
             },
             {
-              "nombre": "Panathinaikos -6.5",
-              "cuota": 1.85
+              "nombre": "Panathinaikos",
+              "cuota": 900.0
             }
           ]
         }
@@ -737,31 +990,31 @@
       "deporte": "Baloncesto",
       "competicion": "Euroliga",
       "hora": "2026-12-18T19:45:00Z",
-      "bookmaker": "William Hill",
+      "bookmaker": "Betfair",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "FC Barcelona Bàsquet",
-              "cuota": 1.33
+              "cuota": 1.01
             },
             {
               "nombre": "Virtus Segafredo Bologna",
-              "cuota": 3.2
+              "cuota": 1.01
             }
           ]
         },
         {
-          "mercado": "Hándicap puntos",
+          "mercado": "H2H Lay",
           "selecciones": [
             {
-              "nombre": "FC Barcelona Bàsquet -6.5",
-              "cuota": 1.85
+              "nombre": "FC Barcelona Bàsquet",
+              "cuota": 900.0
             },
             {
-              "nombre": "Virtus Segafredo Bologna +6.5",
-              "cuota": 1.85
+              "nombre": "Virtus Segafredo Bologna",
+              "cuota": 900.0
             }
           ]
         }
