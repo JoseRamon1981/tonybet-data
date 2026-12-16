@@ -1,42 +1,7 @@
 {
-  "updated_at": "2026-12-16 07:01",
-  "total": 27,
+  "updated_at": "2026-12-16 17:01",
+  "total": 26,
   "events": [
-    {
-      "nombre": "Portland Trail Blazers vs Denver Nuggets",
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "hora": "2026-12-16T04:12:56Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Denver Nuggets -18.0",
-              "cuota": 1.86
-            },
-            {
-              "nombre": "Portland Trail Blazers +18.0",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 223.5",
-              "cuota": 1.89
-            },
-            {
-              "nombre": "Under 223.5",
-              "cuota": 1.89
-            }
-          ]
-        }
-      ]
-    },
     {
       "nombre": "Boston Celtics vs Washington Wizards",
       "deporte": "Baloncesto",
@@ -49,11 +14,11 @@
           "selecciones": [
             {
               "nombre": "Boston Celtics",
-              "cuota": 1.16
+              "cuota": 1.19
             },
             {
               "nombre": "Washington Wizards",
-              "cuota": 5.78
+              "cuota": 5.14
             }
           ]
         },
@@ -62,11 +27,11 @@
           "selecciones": [
             {
               "nombre": "Boston Celtics -12.0",
-              "cuota": 1.93
+              "cuota": 2.01
             },
             {
               "nombre": "Washington Wizards +12.0",
-              "cuota": 1.96
+              "cuota": 1.88
             }
           ]
         },
@@ -74,12 +39,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 218.5",
-              "cuota": 1.91
+              "nombre": "Over 217.0",
+              "cuota": 1.97
             },
             {
-              "nombre": "Under 218.5",
-              "cuota": 1.96
+              "nombre": "Under 217.0",
+              "cuota": 1.92
             }
           ]
         }
@@ -97,11 +62,11 @@
           "selecciones": [
             {
               "nombre": "Charlotte Hornets",
-              "cuota": 1.67
+              "cuota": 1.65
             },
             {
               "nombre": "Los Angeles Clippers",
-              "cuota": 2.33
+              "cuota": 2.38
             }
           ]
         },
@@ -109,12 +74,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Charlotte Hornets -3.0",
-              "cuota": 1.91
+              "nombre": "Charlotte Hornets -4.0",
+              "cuota": 2.02
             },
             {
-              "nombre": "Los Angeles Clippers +3.0",
-              "cuota": 1.98
+              "nombre": "Los Angeles Clippers +4.0",
+              "cuota": 1.89
             }
           ]
         },
@@ -123,11 +88,11 @@
           "selecciones": [
             {
               "nombre": "Over 213.0",
-              "cuota": 1.93
+              "cuota": 2.01
             },
             {
               "nombre": "Under 213.0",
-              "cuota": 1.93
+              "cuota": 1.88
             }
           ]
         }
@@ -138,31 +103,44 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-17T00:10:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Cleveland Cavaliers",
-              "cuota": 2.4
+              "cuota": 2.52
             },
             {
               "nombre": "Orlando Magic",
-              "cuota": 1.69
+              "cuota": 1.59
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Cleveland Cavaliers",
-              "cuota": 2.48
+              "nombre": "Cleveland Cavaliers +4.0",
+              "cuota": 2.01
             },
             {
-              "nombre": "Orlando Magic",
-              "cuota": 1.71
+              "nombre": "Orlando Magic -4.0",
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 217.0",
+              "cuota": 1.99
+            },
+            {
+              "nombre": "Under 217.0",
+              "cuota": 1.9
             }
           ]
         }
@@ -180,7 +158,7 @@
           "selecciones": [
             {
               "nombre": "Detroit Pistons",
-              "cuota": 1.51
+              "cuota": 1.52
             },
             {
               "nombre": "Phoenix Suns",
@@ -193,11 +171,11 @@
           "selecciones": [
             {
               "nombre": "Detroit Pistons -5.0",
-              "cuota": 1.96
+              "cuota": 1.93
             },
             {
               "nombre": "Phoenix Suns +5.0",
-              "cuota": 1.93
+              "cuota": 1.98
             }
           ]
         },
@@ -205,12 +183,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 216.5",
-              "cuota": 1.95
+              "nombre": "Over 215.5",
+              "cuota": 2.0
             },
             {
-              "nombre": "Under 216.5",
-              "cuota": 1.92
+              "nombre": "Under 215.5",
+              "cuota": 1.89
             }
           ]
         }
@@ -228,11 +206,11 @@
           "selecciones": [
             {
               "nombre": "Golden State Warriors",
-              "cuota": 2.0
+              "cuota": 2.48
             },
             {
               "nombre": "Indiana Pacers",
-              "cuota": 1.89
+              "cuota": 1.59
             }
           ]
         },
@@ -240,12 +218,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Golden State Warriors +1.5",
-              "cuota": 1.92
+              "nombre": "Golden State Warriors +3.5",
+              "cuota": 2.03
             },
             {
-              "nombre": "Indiana Pacers -1.5",
-              "cuota": 1.97
+              "nombre": "Indiana Pacers -3.5",
+              "cuota": 1.86
             }
           ]
         },
@@ -253,12 +231,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 233.0",
-              "cuota": 1.95
+              "nombre": "Over 229.0",
+              "cuota": 1.88
             },
             {
-              "nombre": "Under 233.0",
-              "cuota": 1.92
+              "nombre": "Under 229.0",
+              "cuota": 1.97
             }
           ]
         }
@@ -276,11 +254,11 @@
           "selecciones": [
             {
               "nombre": "Brooklyn Nets",
-              "cuota": 2.38
+              "cuota": 2.39
             },
             {
               "nombre": "Dallas Mavericks",
-              "cuota": 1.64
+              "cuota": 1.63
             }
           ]
         },
@@ -289,11 +267,11 @@
           "selecciones": [
             {
               "nombre": "Brooklyn Nets +3.5",
-              "cuota": 1.93
+              "cuota": 1.96
             },
             {
               "nombre": "Dallas Mavericks -3.5",
-              "cuota": 1.95
+              "cuota": 1.93
             }
           ]
         },
@@ -301,12 +279,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 225.5",
-              "cuota": 1.93
+              "nombre": "Over 224.5",
+              "cuota": 1.95
             },
             {
-              "nombre": "Under 225.5",
-              "cuota": 1.93
+              "nombre": "Under 224.5",
+              "cuota": 1.92
             }
           ]
         }
@@ -317,31 +295,44 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2026-12-17T00:40:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "San Antonio Spurs",
-              "cuota": 1.9
+              "cuota": 2.04
             },
             {
               "nombre": "Toronto Raptors",
-              "cuota": 2.06
+              "cuota": 1.87
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "San Antonio Spurs",
-              "cuota": 1.93
+              "nombre": "San Antonio Spurs +1.0",
+              "cuota": 2.0
             },
             {
-              "nombre": "Toronto Raptors",
-              "cuota": 2.1
+              "nombre": "Toronto Raptors -1.0",
+              "cuota": 1.91
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 217.5",
+              "cuota": 1.92
+            },
+            {
+              "nombre": "Under 217.5",
+              "cuota": 1.97
             }
           ]
         }
@@ -359,11 +350,11 @@
           "selecciones": [
             {
               "nombre": "Chicago Bulls",
-              "cuota": 1.78
+              "cuota": 1.94
             },
             {
               "nombre": "Utah Jazz",
-              "cuota": 2.14
+              "cuota": 1.96
             }
           ]
         },
@@ -371,12 +362,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Chicago Bulls -2.5",
-              "cuota": 1.99
+              "nombre": "Chicago Bulls +1.0",
+              "cuota": 1.9
             },
             {
-              "nombre": "Utah Jazz +2.5",
-              "cuota": 1.89
+              "nombre": "Utah Jazz -1.0",
+              "cuota": 2.01
             }
           ]
         },
@@ -385,11 +376,11 @@
           "selecciones": [
             {
               "nombre": "Over 236.0",
-              "cuota": 1.96
+              "cuota": 1.94
             },
             {
               "nombre": "Under 236.0",
-              "cuota": 1.9
+              "cuota": 1.94
             }
           ]
         }
@@ -407,11 +398,11 @@
           "selecciones": [
             {
               "nombre": "Memphis Grizzlies",
-              "cuota": 2.16
+              "cuota": 2.11
             },
             {
               "nombre": "Miami Heat",
-              "cuota": 1.76
+              "cuota": 1.82
             }
           ]
         },
@@ -419,12 +410,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Memphis Grizzlies +2.5",
-              "cuota": 1.9
+              "nombre": "Memphis Grizzlies +2.0",
+              "cuota": 1.95
             },
             {
-              "nombre": "Miami Heat -2.5",
-              "cuota": 1.98
+              "nombre": "Miami Heat -2.0",
+              "cuota": 1.95
             }
           ]
         },
@@ -432,12 +423,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 228.5",
-              "cuota": 1.93
+              "nombre": "Over 226.0",
+              "cuota": 1.95
             },
             {
-              "nombre": "Under 228.5",
-              "cuota": 1.94
+              "nombre": "Under 226.0",
+              "cuota": 1.9
             }
           ]
         }
@@ -455,7 +446,7 @@
           "selecciones": [
             {
               "nombre": "New Orleans Pelicans",
-              "cuota": 3.01
+              "cuota": 3.02
             },
             {
               "nombre": "New York Knicks",
@@ -468,11 +459,11 @@
           "selecciones": [
             {
               "nombre": "New Orleans Pelicans +6.0",
-              "cuota": 1.94
+              "cuota": 1.95
             },
             {
               "nombre": "New York Knicks -6.0",
-              "cuota": 1.94
+              "cuota": 1.95
             }
           ]
         },
@@ -480,12 +471,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 224.0",
-              "cuota": 1.89
+              "nombre": "Over 223.0",
+              "cuota": 1.94
             },
             {
-              "nombre": "Under 224.0",
-              "cuota": 1.98
+              "nombre": "Under 223.0",
+              "cuota": 1.94
             }
           ]
         }
@@ -503,11 +494,11 @@
           "selecciones": [
             {
               "nombre": "Oklahoma City Thunder",
-              "cuota": 1.1
+              "cuota": 1.15
             },
             {
               "nombre": "Sacramento Kings",
-              "cuota": 7.8
+              "cuota": 6.17
             }
           ]
         },
@@ -515,12 +506,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Oklahoma City Thunder -15.0",
-              "cuota": 2.01
+              "nombre": "Oklahoma City Thunder -14.0",
+              "cuota": 1.95
             },
             {
-              "nombre": "Sacramento Kings +15.0",
-              "cuota": 1.88
+              "nombre": "Sacramento Kings +14.0",
+              "cuota": 1.95
             }
           ]
         },
@@ -528,12 +519,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 227.5",
-              "cuota": 1.96
+              "nombre": "Over 224.0",
+              "cuota": 1.93
             },
             {
-              "nombre": "Under 227.5",
-              "cuota": 1.91
+              "nombre": "Under 224.0",
+              "cuota": 1.95
             }
           ]
         }
@@ -551,11 +542,11 @@
           "selecciones": [
             {
               "nombre": "Houston Rockets",
-              "cuota": 1.09
+              "cuota": 1.11
             },
             {
               "nombre": "Milwaukee Bucks",
-              "cuota": 8.43
+              "cuota": 7.14
             }
           ]
         },
@@ -564,11 +555,11 @@
           "selecciones": [
             {
               "nombre": "Houston Rockets -15.0",
-              "cuota": 1.95
+              "cuota": 1.97
             },
             {
               "nombre": "Milwaukee Bucks +15.0",
-              "cuota": 1.93
+              "cuota": 1.92
             }
           ]
         },
@@ -577,11 +568,11 @@
           "selecciones": [
             {
               "nombre": "Over 229.0",
-              "cuota": 1.93
+              "cuota": 1.99
             },
             {
               "nombre": "Under 229.0",
-              "cuota": 1.94
+              "cuota": 1.88
             }
           ]
         }
@@ -599,11 +590,11 @@
           "selecciones": [
             {
               "nombre": "Los Angeles Lakers",
-              "cuota": 2.27
+              "cuota": 2.35
             },
             {
               "nombre": "Minnesota Timberwolves",
-              "cuota": 1.69
+              "cuota": 1.65
             }
           ]
         },
@@ -611,12 +602,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Los Angeles Lakers +2.5",
-              "cuota": 2.0
+              "nombre": "Los Angeles Lakers +3.5",
+              "cuota": 1.93
             },
             {
-              "nombre": "Minnesota Timberwolves -2.5",
-              "cuota": 1.88
+              "nombre": "Minnesota Timberwolves -3.5",
+              "cuota": 1.95
             }
           ]
         },
@@ -624,12 +615,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 226.0",
-              "cuota": 2.01
+              "nombre": "Over 223.5",
+              "cuota": 1.88
             },
             {
-              "nombre": "Under 226.0",
-              "cuota": 1.87
+              "nombre": "Under 223.5",
+              "cuota": 2.0
             }
           ]
         }
@@ -647,11 +638,11 @@
           "selecciones": [
             {
               "nombre": "Beşiktaş J.K.",
-              "cuota": 1.92
+              "cuota": 2.04
             },
             {
               "nombre": "Pallacanestro Olimpia Milano",
-              "cuota": 1.93
+              "cuota": 1.83
             }
           ]
         },
@@ -659,12 +650,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Beşiktaş J.K. -1.0",
-              "cuota": 1.99
+              "nombre": "Beşiktaş J.K. +1.5",
+              "cuota": 1.93
             },
             {
-              "nombre": "Pallacanestro Olimpia Milano +1.0",
-              "cuota": 1.87
+              "nombre": "Pallacanestro Olimpia Milano -1.5",
+              "cuota": 1.93
             }
           ]
         },
@@ -672,12 +663,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 171.0",
-              "cuota": 1.85
+              "nombre": "Over 167.5",
+              "cuota": 2.0
             },
             {
-              "nombre": "Under 171.0",
-              "cuota": 2.0
+              "nombre": "Under 167.5",
+              "cuota": 1.8
             }
           ]
         }
@@ -695,7 +686,7 @@
           "selecciones": [
             {
               "nombre": "KK Crvena zvezda",
-              "cuota": 4.49
+              "cuota": 4.45
             },
             {
               "nombre": "Panathinaikos",
@@ -707,12 +698,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "KK Crvena zvezda +9.5",
-              "cuota": 1.9
+              "nombre": "KK Crvena zvezda +9.0",
+              "cuota": 1.92
             },
             {
-              "nombre": "Panathinaikos -9.5",
-              "cuota": 1.95
+              "nombre": "Panathinaikos -9.0",
+              "cuota": 1.93
             }
           ]
         },
@@ -720,12 +711,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 166.0",
-              "cuota": 1.93
+              "nombre": "Over 167.5",
+              "cuota": 1.77
             },
             {
-              "nombre": "Under 166.0",
-              "cuota": 1.93
+              "nombre": "Under 167.5",
+              "cuota": 2.11
             }
           ]
         }
@@ -743,11 +734,11 @@
           "selecciones": [
             {
               "nombre": "FC Barcelona Bàsquet",
-              "cuota": 1.89
+              "cuota": 1.86
             },
             {
               "nombre": "Saski Baskonia",
-              "cuota": 1.96
+              "cuota": 1.99
             }
           ]
         },
@@ -756,11 +747,11 @@
           "selecciones": [
             {
               "nombre": "FC Barcelona Bàsquet -1.0",
-              "cuota": 1.93
+              "cuota": 1.9
             },
             {
               "nombre": "Saski Baskonia +1.0",
-              "cuota": 1.93
+              "cuota": 1.94
             }
           ]
         },
@@ -768,12 +759,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 175.0",
-              "cuota": 1.91
+              "nombre": "Over 174.0",
+              "cuota": 2.05
             },
             {
-              "nombre": "Under 175.0",
-              "cuota": 1.94
+              "nombre": "Under 174.0",
+              "cuota": 1.81
             }
           ]
         }
@@ -791,11 +782,11 @@
           "selecciones": [
             {
               "nombre": "Hapoel Tel Aviv",
-              "cuota": 1.67
+              "cuota": 1.35
             },
             {
               "nombre": "Žalgiris",
-              "cuota": 2.1
+              "cuota": 1.07
             }
           ]
         },
@@ -804,11 +795,11 @@
           "selecciones": [
             {
               "nombre": "Hapoel Tel Aviv",
-              "cuota": 1.91
+              "cuota": 15.5
             },
             {
               "nombre": "Žalgiris",
-              "cuota": 2.48
+              "cuota": 3.95
             }
           ]
         }
@@ -830,7 +821,7 @@
             },
             {
               "nombre": "Dubai Basketball",
-              "cuota": 1.06
+              "cuota": 1.07
             }
           ]
         },
@@ -839,7 +830,7 @@
           "selecciones": [
             {
               "nombre": "ASVEL Lyon Villeurbanne",
-              "cuota": 18.0
+              "cuota": 15.5
             },
             {
               "nombre": "Dubai Basketball",
@@ -861,7 +852,7 @@
           "selecciones": [
             {
               "nombre": "Fenerbahce SK",
-              "cuota": 1.08
+              "cuota": 1.1
             },
             {
               "nombre": "Maccabi Tel Aviv",
@@ -874,7 +865,7 @@
           "selecciones": [
             {
               "nombre": "Fenerbahce SK",
-              "cuota": 1.14
+              "cuota": 1.18
             },
             {
               "nombre": "Maccabi Tel Aviv",
@@ -900,7 +891,7 @@
             },
             {
               "nombre": "Valencia Basket",
-              "cuota": 1.01
+              "cuota": 3.0
             }
           ]
         },
@@ -909,11 +900,11 @@
           "selecciones": [
             {
               "nombre": "Real Madrid",
-              "cuota": 900.0
+              "cuota": 1.49
             },
             {
               "nombre": "Valencia Basket",
-              "cuota": 900.0
+              "cuota": 1000.0
             }
           ]
         }
@@ -935,7 +926,7 @@
             },
             {
               "nombre": "Pallacanestro Olimpia Milano",
-              "cuota": 1.15
+              "cuota": 1.23
             }
           ]
         },
@@ -944,7 +935,7 @@
           "selecciones": [
             {
               "nombre": "Anadolu Efes",
-              "cuota": 7.8
+              "cuota": 5.4
             },
             {
               "nombre": "Pallacanestro Olimpia Milano",
@@ -966,7 +957,7 @@
           "selecciones": [
             {
               "nombre": "KK Partizan NIS",
-              "cuota": 1.01
+              "cuota": 1.28
             },
             {
               "nombre": "Olympiacos",
@@ -979,11 +970,11 @@
           "selecciones": [
             {
               "nombre": "KK Partizan NIS",
-              "cuota": 110.0
+              "cuota": 900.0
             },
             {
               "nombre": "Olympiacos",
-              "cuota": 110.0
+              "cuota": 4.6
             }
           ]
         }
