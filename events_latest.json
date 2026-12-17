@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:51",
+  "updated_at": "2026-12-17 17:01",
   "total": 13,
   "events": [
     {
@@ -14,7 +14,7 @@
           "selecciones": [
             {
               "nombre": "Dallas Mavericks",
-              "cuota": 3.53
+              "cuota": 3.54
             },
             {
               "nombre": "Philadelphia 76ers",
@@ -62,7 +62,7 @@
           "selecciones": [
             {
               "nombre": "Indiana Pacers",
-              "cuota": 2.12
+              "cuota": 2.13
             },
             {
               "nombre": "Portland Trail Blazers",
@@ -75,11 +75,11 @@
           "selecciones": [
             {
               "nombre": "Indiana Pacers +2.0",
-              "cuota": 1.93
+              "cuota": 1.94
             },
             {
               "nombre": "Portland Trail Blazers -2.0",
-              "cuota": 1.97
+              "cuota": 1.96
             }
           ]
         },
@@ -88,7 +88,7 @@
           "selecciones": [
             {
               "nombre": "Over 226.5",
-              "cuota": 1.91
+              "cuota": 1.9
             },
             {
               "nombre": "Under 226.5",
@@ -110,11 +110,11 @@
           "selecciones": [
             {
               "nombre": "Atlanta Hawks",
-              "cuota": 2.5
+              "cuota": 2.55
             },
             {
               "nombre": "Denver Nuggets",
-              "cuota": 1.6
+              "cuota": 1.58
             }
           ]
         },
@@ -123,11 +123,11 @@
           "selecciones": [
             {
               "nombre": "Atlanta Hawks +4.5",
-              "cuota": 1.92
+              "cuota": 1.95
             },
             {
               "nombre": "Denver Nuggets -4.5",
-              "cuota": 1.99
+              "cuota": 1.95
             }
           ]
         },
@@ -158,11 +158,11 @@
           "selecciones": [
             {
               "nombre": "Hapoel Tel Aviv",
-              "cuota": 1.77
+              "cuota": 1.72
             },
             {
               "nombre": "Žalgiris",
-              "cuota": 2.12
+              "cuota": 2.18
             }
           ]
         },
@@ -170,12 +170,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Hapoel Tel Aviv -1.5",
-              "cuota": 1.85
+              "nombre": "Hapoel Tel Aviv -2.5",
+              "cuota": 1.93
             },
             {
-              "nombre": "Žalgiris +1.5",
-              "cuota": 2.01
+              "nombre": "Žalgiris +2.5",
+              "cuota": 1.93
             }
           ]
         },
@@ -188,7 +188,7 @@
             },
             {
               "nombre": "Under 174.5",
-              "cuota": 1.96
+              "cuota": 1.95
             }
           ]
         }
@@ -219,11 +219,11 @@
           "selecciones": [
             {
               "nombre": "ASVEL Lyon Villeurbanne +7.5",
-              "cuota": 1.96
+              "cuota": 1.97
             },
             {
               "nombre": "Dubai Basketball -7.5",
-              "cuota": 1.89
+              "cuota": 1.88
             }
           ]
         },
@@ -231,12 +231,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 177.5",
-              "cuota": 1.91
+              "nombre": "Over 178.5",
+              "cuota": 1.89
             },
             {
-              "nombre": "Under 177.5",
-              "cuota": 1.94
+              "nombre": "Under 178.5",
+              "cuota": 1.96
             }
           ]
         }
@@ -280,11 +280,11 @@
           "selecciones": [
             {
               "nombre": "Over 167.0",
-              "cuota": 1.93
+              "cuota": 1.94
             },
             {
               "nombre": "Under 167.0",
-              "cuota": 1.93
+              "cuota": 1.91
             }
           ]
         }
@@ -306,7 +306,7 @@
             },
             {
               "nombre": "Valencia Basket",
-              "cuota": 3.08
+              "cuota": 3.07
             }
           ]
         },
@@ -332,7 +332,7 @@
             },
             {
               "nombre": "Under 187.5",
-              "cuota": 1.92
+              "cuota": 1.93
             }
           ]
         }
@@ -343,31 +343,44 @@
       "deporte": "Baloncesto",
       "competicion": "Euroliga",
       "hora": "2026-12-18T17:30:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Anadolu Efes",
-              "cuota": 1.11
+              "cuota": 1.56
             },
             {
               "nombre": "Pallacanestro Olimpia Milano",
-              "cuota": 2.12
+              "cuota": 2.51
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Anadolu Efes",
-              "cuota": 1.89
+              "nombre": "Anadolu Efes -4.0",
+              "cuota": 1.94
             },
             {
-              "nombre": "Pallacanestro Olimpia Milano",
-              "cuota": 11.0
+              "nombre": "Pallacanestro Olimpia Milano +4.0",
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 165.0",
+              "cuota": 1.95
+            },
+            {
+              "nombre": "Under 165.0",
+              "cuota": 1.9
             }
           ]
         }
@@ -378,31 +391,44 @@
       "deporte": "Baloncesto",
       "competicion": "Euroliga",
       "hora": "2026-12-18T18:30:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "KK Partizan NIS",
-              "cuota": 1.45
+              "cuota": 5.06
             },
             {
               "nombre": "Olympiacos",
-              "cuota": 1.12
+              "cuota": 1.19
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "KK Partizan NIS",
-              "cuota": 1000.0
+              "nombre": "KK Partizan NIS +10.0",
+              "cuota": 1.89
             },
             {
-              "nombre": "Olympiacos",
-              "cuota": 3.25
+              "nombre": "Olympiacos -10.0",
+              "cuota": 1.96
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 162.5",
+              "cuota": 1.83
+            },
+            {
+              "nombre": "Under 162.5",
+              "cuota": 2.03
             }
           ]
         }
@@ -413,31 +439,44 @@
       "deporte": "Baloncesto",
       "competicion": "Euroliga",
       "hora": "2026-12-18T19:00:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "FC Bayern München",
-              "cuota": 3.25
-            },
-            {
-              "nombre": "Panathinaikos",
-              "cuota": 1.37
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "FC Bayern München",
-              "cuota": 3.65
+              "cuota": 2.85
             },
             {
               "nombre": "Panathinaikos",
               "cuota": 1.45
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "FC Bayern München +5.5",
+              "cuota": 1.86
+            },
+            {
+              "nombre": "Panathinaikos -5.5",
+              "cuota": 1.99
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 172.0",
+              "cuota": 1.9
+            },
+            {
+              "nombre": "Under 172.0",
+              "cuota": 1.95
             }
           ]
         }
@@ -448,31 +487,44 @@
       "deporte": "Baloncesto",
       "competicion": "Euroliga",
       "hora": "2026-12-18T19:30:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Beşiktaş J.K.",
-              "cuota": 1.01
+              "cuota": 5.73
             },
             {
               "nombre": "KK Crvena zvezda",
-              "cuota": 1.01
+              "cuota": 1.16
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Beşiktaş J.K.",
-              "cuota": 900.0
+              "nombre": "Beşiktaş J.K. +10.5",
+              "cuota": 1.93
             },
             {
-              "nombre": "KK Crvena zvezda",
-              "cuota": 900.0
+              "nombre": "KK Crvena zvezda -10.5",
+              "cuota": 1.92
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 172.0",
+              "cuota": 1.87
+            },
+            {
+              "nombre": "Under 172.0",
+              "cuota": 1.98
             }
           ]
         }
@@ -483,31 +535,44 @@
       "deporte": "Baloncesto",
       "competicion": "Euroliga",
       "hora": "2026-12-18T19:30:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Paris Basketball",
-              "cuota": 1.12
+              "cuota": 1.93
             },
             {
               "nombre": "Saski Baskonia",
-              "cuota": 2.0
+              "cuota": 1.92
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Paris Basketball",
-              "cuota": 1.99
+              "nombre": "Paris Basketball +1.5",
+              "cuota": 1.88
             },
             {
-              "nombre": "Saski Baskonia",
-              "cuota": 9.4
+              "nombre": "Saski Baskonia -1.5",
+              "cuota": 1.98
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 183.5",
+              "cuota": 1.93
+            },
+            {
+              "nombre": "Under 183.5",
+              "cuota": 1.92
             }
           ]
         }
@@ -518,7 +583,7 @@
       "deporte": "Baloncesto",
       "competicion": "Euroliga",
       "hora": "2026-12-18T19:45:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
@@ -529,20 +594,33 @@
             },
             {
               "nombre": "Virtus Segafredo Bologna",
-              "cuota": 2.92
+              "cuota": 2.84
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "FC Barcelona Bàsquet",
-              "cuota": 1.53
+              "nombre": "FC Barcelona Bàsquet -4.5",
+              "cuota": 1.86
             },
             {
-              "nombre": "Virtus Segafredo Bologna",
-              "cuota": 3.15
+              "nombre": "Virtus Segafredo Bologna +4.5",
+              "cuota": 2.0
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 180.0",
+              "cuota": 1.89
+            },
+            {
+              "nombre": "Under 180.0",
+              "cuota": 1.96
             }
           ]
         }
