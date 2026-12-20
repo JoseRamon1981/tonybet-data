@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20 13:57",
-  "total": 62,
+  "updated_at": "2026-12-20 17:01",
+  "total": 10,
   "events": [
     {
       "nombre": "Brooklyn Nets vs Washington Wizards",
@@ -14,11 +14,11 @@
           "selecciones": [
             {
               "nombre": "Brooklyn Nets",
-              "cuota": 1.69
+              "cuota": 1.7
             },
             {
               "nombre": "Washington Wizards",
-              "cuota": 2.27
+              "cuota": 2.26
             }
           ]
         },
@@ -31,7 +31,7 @@
             },
             {
               "nombre": "Washington Wizards +3.5",
-              "cuota": 1.88
+              "cuota": 1.87
             }
           ]
         },
@@ -40,11 +40,11 @@
           "selecciones": [
             {
               "nombre": "Over 223.5",
-              "cuota": 1.91
+              "cuota": 1.88
             },
             {
               "nombre": "Under 223.5",
-              "cuota": 1.96
+              "cuota": 1.99
             }
           ]
         }
@@ -62,11 +62,11 @@
           "selecciones": [
             {
               "nombre": "Houston Rockets",
-              "cuota": 1.37
+              "cuota": 1.34
             },
             {
               "nombre": "Toronto Raptors",
-              "cuota": 3.27
+              "cuota": 3.5
             }
           ]
         },
@@ -74,12 +74,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Houston Rockets -7.0",
-              "cuota": 1.88
+              "nombre": "Houston Rockets -8.0",
+              "cuota": 1.93
             },
             {
-              "nombre": "Toronto Raptors +7.0",
-              "cuota": 2.01
+              "nombre": "Toronto Raptors +8.0",
+              "cuota": 1.97
             }
           ]
         },
@@ -88,11 +88,11 @@
           "selecciones": [
             {
               "nombre": "Over 223.5",
-              "cuota": 1.93
+              "cuota": 1.94
             },
             {
               "nombre": "Under 223.5",
-              "cuota": 1.93
+              "cuota": 1.94
             }
           ]
         }
@@ -110,11 +110,11 @@
           "selecciones": [
             {
               "nombre": "Memphis Grizzlies",
-              "cuota": 1.53
+              "cuota": 1.54
             },
             {
               "nombre": "Phoenix Suns",
-              "cuota": 2.65
+              "cuota": 2.64
             }
           ]
         },
@@ -123,11 +123,11 @@
           "selecciones": [
             {
               "nombre": "Memphis Grizzlies -5.5",
-              "cuota": 2.0
+              "cuota": 2.02
             },
             {
               "nombre": "Phoenix Suns +5.5",
-              "cuota": 1.89
+              "cuota": 1.88
             }
           ]
         },
@@ -135,12 +135,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 221.5",
-              "cuota": 1.92
+              "nombre": "Over 220.0",
+              "cuota": 1.87
             },
             {
-              "nombre": "Under 221.5",
-              "cuota": 1.95
+              "nombre": "Under 220.0",
+              "cuota": 2.03
             }
           ]
         }
@@ -158,11 +158,11 @@
           "selecciones": [
             {
               "nombre": "Cleveland Cavaliers",
-              "cuota": 1.36
+              "cuota": 1.34
             },
             {
               "nombre": "Utah Jazz",
-              "cuota": 3.36
+              "cuota": 3.53
             }
           ]
         },
@@ -171,11 +171,11 @@
           "selecciones": [
             {
               "nombre": "Cleveland Cavaliers -7.5",
-              "cuota": 1.95
+              "cuota": 1.93
             },
             {
               "nombre": "Utah Jazz +7.5",
-              "cuota": 1.93
+              "cuota": 1.98
             }
           ]
         },
@@ -184,11 +184,11 @@
           "selecciones": [
             {
               "nombre": "Over 237.0",
-              "cuota": 1.88
+              "cuota": 1.89
             },
             {
               "nombre": "Under 237.0",
-              "cuota": 1.99
+              "cuota": 2.0
             }
           ]
         }
@@ -206,11 +206,11 @@
           "selecciones": [
             {
               "nombre": "Miami Heat",
-              "cuota": 1.15
+              "cuota": 1.16
             },
             {
               "nombre": "Sacramento Kings",
-              "cuota": 5.84
+              "cuota": 5.95
             }
           ]
         },
@@ -219,11 +219,11 @@
           "selecciones": [
             {
               "nombre": "Miami Heat -13.5",
-              "cuota": 1.91
+              "cuota": 1.92
             },
             {
               "nombre": "Sacramento Kings +13.5",
-              "cuota": 1.97
+              "cuota": 1.99
             }
           ]
         },
@@ -232,11 +232,11 @@
           "selecciones": [
             {
               "nombre": "Over 233.5",
-              "cuota": 1.95
+              "cuota": 2.01
             },
             {
               "nombre": "Under 233.5",
-              "cuota": 1.92
+              "cuota": 1.88
             }
           ]
         }
@@ -254,11 +254,11 @@
           "selecciones": [
             {
               "nombre": "Atlanta Hawks",
-              "cuota": 1.93
+              "cuota": 1.94
             },
             {
               "nombre": "Oklahoma City Thunder",
-              "cuota": 1.96
+              "cuota": 1.94
             }
           ]
         },
@@ -271,7 +271,7 @@
             },
             {
               "nombre": "Oklahoma City Thunder -1.0",
-              "cuota": 1.98
+              "cuota": 1.99
             }
           ]
         },
@@ -279,12 +279,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 224.5",
-              "cuota": 1.92
+              "nombre": "Over 226.0",
+              "cuota": 1.94
             },
             {
-              "nombre": "Under 224.5",
-              "cuota": 1.95
+              "nombre": "Under 226.0",
+              "cuota": 1.93
             }
           ]
         }
@@ -302,11 +302,11 @@
           "selecciones": [
             {
               "nombre": "New Orleans Pelicans",
-              "cuota": 4.02
+              "cuota": 4.34
             },
             {
               "nombre": "San Antonio Spurs",
-              "cuota": 1.27
+              "cuota": 1.25
             }
           ]
         },
@@ -315,11 +315,11 @@
           "selecciones": [
             {
               "nombre": "New Orleans Pelicans +10.0",
-              "cuota": 1.92
+              "cuota": 1.98
             },
             {
               "nombre": "San Antonio Spurs -10.0",
-              "cuota": 1.97
+              "cuota": 1.93
             }
           ]
         },
@@ -328,11 +328,11 @@
           "selecciones": [
             {
               "nombre": "Over 226.0",
-              "cuota": 1.96
+              "cuota": 2.0
             },
             {
               "nombre": "Under 226.0",
-              "cuota": 1.91
+              "cuota": 1.89
             }
           ]
         }
@@ -350,11 +350,11 @@
           "selecciones": [
             {
               "nombre": "Boston Celtics",
-              "cuota": 1.34
+              "cuota": 1.32
             },
             {
               "nombre": "Detroit Pistons",
-              "cuota": 3.48
+              "cuota": 3.61
             }
           ]
         },
@@ -362,12 +362,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Boston Celtics -7.5",
-              "cuota": 1.92
+              "nombre": "Boston Celtics -8.5",
+              "cuota": 1.99
             },
             {
-              "nombre": "Detroit Pistons +7.5",
-              "cuota": 1.97
+              "nombre": "Detroit Pistons +8.5",
+              "cuota": 1.9
             }
           ]
         },
@@ -398,11 +398,11 @@
           "selecciones": [
             {
               "nombre": "Golden State Warriors",
-              "cuota": 1.53
+              "cuota": 1.56
             },
             {
               "nombre": "Milwaukee Bucks",
-              "cuota": 2.66
+              "cuota": 2.57
             }
           ]
         },
@@ -410,12 +410,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Golden State Warriors -5.5",
-              "cuota": 1.97
+              "nombre": "Golden State Warriors -4.5",
+              "cuota": 1.92
             },
             {
-              "nombre": "Milwaukee Bucks +5.5",
-              "cuota": 1.92
+              "nombre": "Milwaukee Bucks +4.5",
+              "cuota": 1.97
             }
           ]
         },
@@ -446,11 +446,11 @@
           "selecciones": [
             {
               "nombre": "Indiana Pacers",
-              "cuota": 1.58
+              "cuota": 1.51
             },
             {
               "nombre": "Los Angeles Clippers",
-              "cuota": 2.52
+              "cuota": 2.71
             }
           ]
         },
@@ -458,12 +458,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Indiana Pacers -4.5",
-              "cuota": 1.98
+              "nombre": "Indiana Pacers -5.0",
+              "cuota": 1.93
             },
             {
-              "nombre": "Los Angeles Clippers +4.5",
-              "cuota": 1.91
+              "nombre": "Los Angeles Clippers +5.0",
+              "cuota": 1.96
             }
           ]
         },
@@ -472,2049 +472,11 @@
           "selecciones": [
             {
               "nombre": "Over 224.0",
-              "cuota": 2.01
+              "cuota": 1.93
             },
             {
               "nombre": "Under 224.0",
-              "cuota": 1.86
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Beşiktaş J.K. vs Fenerbahce SK",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-22T17:00:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Beşiktaş J.K.",
-              "cuota": 2.14
-            },
-            {
-              "nombre": "Fenerbahce SK",
-              "cuota": 1.57
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "Beşiktaş J.K.",
-              "cuota": 2.76
-            },
-            {
-              "nombre": "Fenerbahce SK",
-              "cuota": 1.88
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Hapoel Tel Aviv vs KK Partizan NIS",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-22T18:45:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Hapoel Tel Aviv",
-              "cuota": 1.38
-            },
-            {
-              "nombre": "KK Partizan NIS",
-              "cuota": 1.01
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "Hapoel Tel Aviv",
-              "cuota": 1.53
-            },
-            {
-              "nombre": "KK Partizan NIS",
-              "cuota": 3.65
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "ASVEL Lyon Villeurbanne vs FC Barcelona Bàsquet",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-22T19:00:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "ASVEL Lyon Villeurbanne",
-              "cuota": 1.01
-            },
-            {
-              "nombre": "FC Barcelona Bàsquet",
-              "cuota": 1.01
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "ASVEL Lyon Villeurbanne",
-              "cuota": 900.0
-            },
-            {
-              "nombre": "FC Barcelona Bàsquet",
-              "cuota": 900.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "FC Bayern München vs Olympiacos",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-22T19:00:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "FC Bayern München",
-              "cuota": 1.01
-            },
-            {
-              "nombre": "Olympiacos",
-              "cuota": 1.01
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "FC Bayern München",
-              "cuota": 900.0
-            },
-            {
-              "nombre": "Olympiacos",
-              "cuota": 1.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Virtus Segafredo Bologna vs Real Madrid",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-22T19:30:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Real Madrid",
-              "cuota": 1.5
-            },
-            {
-              "nombre": "Virtus Segafredo Bologna",
-              "cuota": 1.01
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "Real Madrid",
-              "cuota": 900.0
-            },
-            {
-              "nombre": "Virtus Segafredo Bologna",
-              "cuota": 3.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Dubai Basketball vs Panathinaikos",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-23T16:00:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Dubai Basketball",
-              "cuota": 1.01
-            },
-            {
-              "nombre": "Panathinaikos",
-              "cuota": 1.91
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "Dubai Basketball",
-              "cuota": 1.97
-            },
-            {
-              "nombre": "Panathinaikos",
-              "cuota": 110.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Žalgiris vs Valencia Basket",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-23T18:00:00Z",
-      "bookmaker": "Marathon Bet",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Valencia Basket",
-              "cuota": 2.04
-            },
-            {
-              "nombre": "Žalgiris",
-              "cuota": 1.77
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Valencia Basket +1.5",
-              "cuota": 1.87
-            },
-            {
-              "nombre": "Žalgiris -1.5",
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 179.5",
-              "cuota": 1.84
-            },
-            {
-              "nombre": "Under 179.5",
-              "cuota": 1.94
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "KK Crvena zvezda vs Saski Baskonia",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-23T19:00:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "KK Crvena zvezda",
-              "cuota": 1.01
-            },
-            {
-              "nombre": "Saski Baskonia",
-              "cuota": 1.01
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "KK Crvena zvezda",
-              "cuota": 1.3
-            },
-            {
-              "nombre": "Saski Baskonia",
-              "cuota": 110.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Maccabi Tel Aviv vs Anadolu Efes",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-23T19:05:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Anadolu Efes",
-              "cuota": 1.03
-            },
-            {
-              "nombre": "Maccabi Tel Aviv",
-              "cuota": 1.01
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "Anadolu Efes",
-              "cuota": 1000.0
-            },
-            {
-              "nombre": "Maccabi Tel Aviv",
-              "cuota": 36.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Pallacanestro Olimpia Milano vs Paris Basketball",
-      "deporte": "Baloncesto",
-      "competicion": "Euroliga",
-      "hora": "2026-12-23T19:30:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Pallacanestro Olimpia Milano",
-              "cuota": 1.04
-            },
-            {
-              "nombre": "Paris Basketball",
-              "cuota": 1.01
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "Pallacanestro Olimpia Milano",
-              "cuota": 1000.0
-            },
-            {
-              "nombre": "Paris Basketball",
-              "cuota": 26.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Rutgers Scarlet Knights vs Army Knights",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T17:00:00Z",
-      "bookmaker": "Betway",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Army Knights",
-              "cuota": 23.0
-            },
-            {
-              "nombre": "Rutgers Scarlet Knights",
-              "cuota": 1.01
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Boston College Eagles vs New Haven Chargers",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T17:00:00Z",
-      "bookmaker": "William Hill",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Boston College Eagles",
-              "cuota": 1.01
-            },
-            {
-              "nombre": "New Haven Chargers",
-              "cuota": 21.0
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Boston College Eagles -24.5",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "New Haven Chargers +24.5",
-              "cuota": 1.83
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 127.5",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "Under 127.5",
-              "cuota": 1.83
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Colgate Raiders vs Siena Saints",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T17:00:00Z",
-      "bookmaker": "Betway",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Colgate Raiders",
-              "cuota": 2.35
-            },
-            {
-              "nombre": "Siena Saints",
-              "cuota": 1.61
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "UMass Lowell River Hawks vs Boston Univ. Terriers",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T18:00:00Z",
-      "bookmaker": "William Hill",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Boston Univ. Terriers",
-              "cuota": 1.73
-            },
-            {
-              "nombre": "UMass Lowell River Hawks",
-              "cuota": 2.0
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Boston Univ. Terriers -1.5",
-              "cuota": 2.0
-            },
-            {
-              "nombre": "UMass Lowell River Hawks +1.5",
-              "cuota": 1.73
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 139.5",
-              "cuota": 1.8
-            },
-            {
-              "nombre": "Under 139.5",
-              "cuota": 1.91
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Bryant Bulldogs vs Delaware Blue Hens",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T18:00:00Z",
-      "bookmaker": "Betway",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Bryant Bulldogs",
-              "cuota": 2.15
-            },
-            {
-              "nombre": "Delaware Blue Hens",
-              "cuota": 1.71
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Florida St Seminoles vs Houston Cougars",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T18:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Florida St Seminoles",
-              "cuota": 7.36
-            },
-            {
-              "nombre": "Houston Cougars",
-              "cuota": 1.11
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Florida St Seminoles +12.5",
-              "cuota": 1.95
-            },
-            {
-              "nombre": "Houston Cougars -12.5",
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 150.5",
-              "cuota": 1.99
-            },
-            {
-              "nombre": "Under 150.5",
-              "cuota": 1.83
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "New Hampshire Wildcats vs Manhattan Jaspers",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T18:00:00Z",
-      "bookmaker": "Betway",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Manhattan Jaspers",
-              "cuota": 2.0
-            },
-            {
-              "nombre": "New Hampshire Wildcats",
-              "cuota": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Oklahoma St Cowboys vs Northwestern Wildcats",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T18:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Northwestern Wildcats",
-              "cuota": 10.47
-            },
-            {
-              "nombre": "Oklahoma St Cowboys",
-              "cuota": 1.06
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Northwestern Wildcats +16.0",
-              "cuota": 1.86
-            },
-            {
-              "nombre": "Oklahoma St Cowboys -16.0",
-              "cuota": 2.0
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 148.0",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "Under 148.0",
-              "cuota": 1.99
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Minnesota Golden Gophers vs Alcorn St Braves",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T19:00:00Z",
-      "bookmaker": "William Hill",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Alcorn St Braves",
-              "cuota": 41.0
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Alcorn St Braves +36.5",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "Minnesota Golden Gophers -36.5",
-              "cuota": 1.83
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 150.5",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "Under 150.5",
-              "cuota": 1.83
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Fordham Rams vs Central Connecticut St Blue Devils",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T19:00:00Z",
-      "bookmaker": "Betway",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Central Connecticut St Blue Devils",
-              "cuota": 13.0
-            },
-            {
-              "nombre": "Fordham Rams",
-              "cuota": 1.03
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Dartmouth Big Green vs Sacred Heart Pioneers",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T19:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Dartmouth Big Green",
-              "cuota": 1.62
-            },
-            {
-              "nombre": "Sacred Heart Pioneers",
-              "cuota": 2.36
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Dartmouth Big Green -3.5",
-              "cuota": 1.9
-            },
-            {
-              "nombre": "Sacred Heart Pioneers +3.5",
-              "cuota": 1.95
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 154.5",
-              "cuota": 1.87
-            },
-            {
-              "nombre": "Under 154.5",
-              "cuota": 1.95
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Duquesne Dukes vs Niagara Purple Eagles",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T19:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Duquesne Dukes -17.0",
-              "cuota": 1.9
-            },
-            {
-              "nombre": "Niagara Purple Eagles +17.0",
-              "cuota": 1.95
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 141.5",
-              "cuota": 1.9
-            },
-            {
-              "nombre": "Under 141.5",
-              "cuota": 1.92
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Florida Int'l Golden Panthers vs Lehigh Mountain Hawks",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T19:00:00Z",
-      "bookmaker": "Betway",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Florida Int'l Golden Panthers",
-              "cuota": 1.18
-            },
-            {
-              "nombre": "Lehigh Mountain Hawks",
-              "cuota": 4.75
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Georgia Bulldogs vs Gardner-Webb Bulldogs",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T19:00:00Z",
-      "bookmaker": "William Hill",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Gardner-Webb Bulldogs",
-              "cuota": 41.0
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Gardner-Webb Bulldogs +30.5",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "Georgia Bulldogs -30.5",
-              "cuota": 1.83
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 151.5",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "Under 151.5",
-              "cuota": 1.83
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "North Dakota St Bison vs Idaho State Bengals",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T19:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Idaho State Bengals",
-              "cuota": 3.75
-            },
-            {
-              "nombre": "North Dakota St Bison",
-              "cuota": 1.3
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Idaho State Bengals +7.5",
               "cuota": 1.93
-            },
-            {
-              "nombre": "North Dakota St Bison -7.5",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 154.0",
-              "cuota": 1.9
-            },
-            {
-              "nombre": "Under 154.0",
-              "cuota": 1.92
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Robert Morris Colonials vs Vermont Catamounts",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T19:00:00Z",
-      "bookmaker": "Betway",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Robert Morris Colonials",
-              "cuota": 2.05
-            },
-            {
-              "nombre": "Vermont Catamounts",
-              "cuota": 1.77
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "California Golden Bears vs Southern Jaguars",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T20:00:00Z",
-      "bookmaker": "Betway",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "California Golden Bears",
-              "cuota": 1.01
-            },
-            {
-              "nombre": "Southern Jaguars",
-              "cuota": 26.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Saint Louis Billikens vs Jackson St Tigers",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T20:00:00Z",
-      "bookmaker": "William Hill",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Jackson St Tigers",
-              "cuota": 41.0
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Jackson St Tigers +30.5",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "Saint Louis Billikens -30.5",
-              "cuota": 1.83
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 158.5",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "Under 158.5",
-              "cuota": 1.83
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Virginia Cavaliers vs UConn Huskies",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T20:00:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "UConn Huskies",
-              "cuota": 1.54
-            },
-            {
-              "nombre": "Virginia Cavaliers",
-              "cuota": 2.42
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "UConn Huskies",
-              "cuota": 1.7
-            },
-            {
-              "nombre": "Virginia Cavaliers",
-              "cuota": 2.86
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "North Texas Mean Green vs Bethune-Cookman Wildcats",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T21:00:00Z",
-      "bookmaker": "Betway",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Bethune-Cookman Wildcats",
-              "cuota": 6.0
-            },
-            {
-              "nombre": "North Texas Mean Green",
-              "cuota": 1.14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Nebraska Cornhuskers vs Fairleigh Dickinson Knights",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T21:00:00Z",
-      "bookmaker": "Paddy Power",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Fairleigh Dickinson Knights",
-              "cuota": 151.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Harvard Crimson vs Northern Kentucky Norse",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T21:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Harvard Crimson",
-              "cuota": 1.36
-            },
-            {
-              "nombre": "Northern Kentucky Norse",
-              "cuota": 3.27
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Harvard Crimson -6.5",
-              "cuota": 1.93
-            },
-            {
-              "nombre": "Northern Kentucky Norse +6.5",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 138.5",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "Under 138.5",
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Tennessee Volunteers vs Marist Red Foxes",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T21:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Marist Red Foxes +29.0",
-              "cuota": 1.93
-            },
-            {
-              "nombre": "Tennessee Volunteers -29.0",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 131.0",
-              "cuota": 1.89
-            },
-            {
-              "nombre": "Under 131.0",
-              "cuota": 1.93
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Oregon Ducks vs Portland St Vikings",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T21:30:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Oregon Ducks",
-              "cuota": 1.07
-            },
-            {
-              "nombre": "Portland St Vikings",
-              "cuota": 9.45
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Oregon Ducks -14.5",
-              "cuota": 1.94
-            },
-            {
-              "nombre": "Portland St Vikings +14.5",
-              "cuota": 1.91
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 156.0",
-              "cuota": 1.97
-            },
-            {
-              "nombre": "Under 156.0",
-              "cuota": 1.85
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "CSU Fullerton Titans vs Utah Tech Trailblazers",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T22:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "CSU Fullerton Titans",
-              "cuota": 1.22
-            },
-            {
-              "nombre": "Utah Tech Trailblazers",
-              "cuota": 4.53
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "CSU Fullerton Titans -10.0",
-              "cuota": 2.01
-            },
-            {
-              "nombre": "Utah Tech Trailblazers +10.0",
-              "cuota": 1.85
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 167.0",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "Under 167.0",
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Colorado St Rams vs Florida Atlantic Owls",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T23:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Colorado St Rams",
-              "cuota": 1.46
-            },
-            {
-              "nombre": "Florida Atlantic Owls",
-              "cuota": 2.84
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Colorado St Rams -5.0",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "Florida Atlantic Owls +5.0",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 157.0",
-              "cuota": 1.89
-            },
-            {
-              "nombre": "Under 157.0",
-              "cuota": 1.93
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Montana St Bobcats vs North Dakota Fighting Hawks",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-20T23:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Montana St Bobcats",
-              "cuota": 1.16
-            },
-            {
-              "nombre": "North Dakota Fighting Hawks",
-              "cuota": 5.74
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Montana St Bobcats -11.0",
-              "cuota": 1.98
-            },
-            {
-              "nombre": "North Dakota Fighting Hawks +11.0",
-              "cuota": 1.87
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 149.5",
-              "cuota": 1.91
-            },
-            {
-              "nombre": "Under 149.5",
-              "cuota": 1.91
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Arizona St Sun Devils vs San Diego Toreros",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-21T00:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Arizona St Sun Devils",
-              "cuota": 1.1
-            },
-            {
-              "nombre": "San Diego Toreros",
-              "cuota": 7.9
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Arizona St Sun Devils -13.5",
-              "cuota": 1.88
-            },
-            {
-              "nombre": "San Diego Toreros +13.5",
-              "cuota": 1.96
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 141.0",
-              "cuota": 1.91
-            },
-            {
-              "nombre": "Under 141.0",
-              "cuota": 1.91
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Omaha Mavericks vs Kent State Golden Flashes",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-21T00:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Kent State Golden Flashes",
-              "cuota": 1.19
-            },
-            {
-              "nombre": "Omaha Mavericks",
-              "cuota": 4.96
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Kent State Golden Flashes -9.5",
-              "cuota": 1.93
-            },
-            {
-              "nombre": "Omaha Mavericks +9.5",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 145.0",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "Under 145.0",
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Missouri Tigers vs Illinois Fighting Illini",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-21T00:30:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Illinois Fighting Illini -20.5",
-              "cuota": 1.96
-            },
-            {
-              "nombre": "Missouri Tigers +20.5",
-              "cuota": 1.89
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 170.5",
-              "cuota": 1.9
-            },
-            {
-              "nombre": "Under 170.5",
-              "cuota": 1.92
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Loyola (Chi) Ramblers vs Nevada Wolf Pack",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-21T01:30:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Loyola (Chi) Ramblers",
-              "cuota": 3.87
-            },
-            {
-              "nombre": "Nevada Wolf Pack",
-              "cuota": 1.28
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Loyola (Chi) Ramblers +8.0",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "Nevada Wolf Pack -8.0",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 142.5",
-              "cuota": 1.93
-            },
-            {
-              "nombre": "Under 142.5",
-              "cuota": 1.88
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "UTEP Miners vs Howard Bison",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-21T02:00:00Z",
-      "bookmaker": "Betfair",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Howard Bison",
-              "cuota": 3.4
-            },
-            {
-              "nombre": "UTEP Miners",
-              "cuota": 1.01
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
-          "selecciones": [
-            {
-              "nombre": "Howard Bison",
-              "cuota": 900.0
-            },
-            {
-              "nombre": "UTEP Miners",
-              "cuota": 1.42
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Hawai'i Rainbow Warriors vs UC Irvine Anteaters",
-      "deporte": "Baloncesto",
-      "competicion": "NCAA Baloncesto",
-      "hora": "2026-12-21T03:00:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Hawai'i Rainbow Warriors",
-              "cuota": 1.92
-            },
-            {
-              "nombre": "UC Irvine Anteaters",
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap puntos",
-          "selecciones": [
-            {
-              "nombre": "Hawai'i Rainbow Warriors +1.0",
-              "cuota": 1.87
-            },
-            {
-              "nombre": "UC Irvine Anteaters -1.0",
-              "cuota": 1.98
-            }
-          ]
-        },
-        {
-          "mercado": "Total puntos",
-          "selecciones": [
-            {
-              "nombre": "Over 142.0",
-              "cuota": 1.85
-            },
-            {
-              "nombre": "Under 142.0",
-              "cuota": 1.98
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Chicago Blackhawks vs Ottawa Senators",
-      "deporte": "Hockey hielo",
-      "competicion": "NHL",
-      "hora": "2026-12-20T13:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Chicago Blackhawks",
-              "cuota": 3.51
-            },
-            {
-              "nombre": "Ottawa Senators",
-              "cuota": 1.34
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap",
-          "selecciones": [
-            {
-              "nombre": "Chicago Blackhawks +1.5",
-              "cuota": 1.94
-            },
-            {
-              "nombre": "Ottawa Senators -1.5",
-              "cuota": 1.94
-            }
-          ]
-        },
-        {
-          "mercado": "Total goles",
-          "selecciones": [
-            {
-              "nombre": "Over 5.5",
-              "cuota": 1.85
-            },
-            {
-              "nombre": "Under 5.5",
-              "cuota": 2.03
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Boston Bruins vs Philadelphia Flyers",
-      "deporte": "Hockey hielo",
-      "competicion": "NHL",
-      "hora": "2026-12-20T18:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Boston Bruins",
-              "cuota": 1.93
-            },
-            {
-              "nombre": "Philadelphia Flyers",
-              "cuota": 1.97
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap",
-          "selecciones": [
-            {
-              "nombre": "Boston Bruins -1.5",
-              "cuota": 3.28
-            },
-            {
-              "nombre": "Philadelphia Flyers +1.5",
-              "cuota": 1.37
-            }
-          ]
-        },
-        {
-          "mercado": "Total goles",
-          "selecciones": [
-            {
-              "nombre": "Over 6.0",
-              "cuota": 1.85
-            },
-            {
-              "nombre": "Under 6.0",
-              "cuota": 2.03
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Winnipeg Jets vs Dallas Stars",
-      "deporte": "Hockey hielo",
-      "competicion": "NHL",
-      "hora": "2026-12-20T22:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Dallas Stars",
-              "cuota": 1.8
-            },
-            {
-              "nombre": "Winnipeg Jets",
-              "cuota": 2.13
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap",
-          "selecciones": [
-            {
-              "nombre": "Dallas Stars -1.5",
-              "cuota": 3.08
-            },
-            {
-              "nombre": "Winnipeg Jets +1.5",
-              "cuota": 1.41
-            }
-          ]
-        },
-        {
-          "mercado": "Total goles",
-          "selecciones": [
-            {
-              "nombre": "Over 5.5",
-              "cuota": 1.85
-            },
-            {
-              "nombre": "Under 5.5",
-              "cuota": 2.03
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Detroit Red Wings vs Tampa Bay Lightning",
-      "deporte": "Hockey hielo",
-      "competicion": "NHL",
-      "hora": "2026-12-20T22:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Detroit Red Wings",
-              "cuota": 2.09
-            },
-            {
-              "nombre": "Tampa Bay Lightning",
-              "cuota": 1.83
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap",
-          "selecciones": [
-            {
-              "nombre": "Detroit Red Wings +1.5",
-              "cuota": 1.42
-            },
-            {
-              "nombre": "Tampa Bay Lightning -1.5",
-              "cuota": 3.06
-            }
-          ]
-        },
-        {
-          "mercado": "Total goles",
-          "selecciones": [
-            {
-              "nombre": "Over 6.0",
-              "cuota": 1.88
-            },
-            {
-              "nombre": "Under 6.0",
-              "cuota": 1.98
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Buffalo Sabres vs Los Angeles Kings",
-      "deporte": "Hockey hielo",
-      "competicion": "NHL",
-      "hora": "2026-12-20T23:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Buffalo Sabres",
-              "cuota": 1.66
-            },
-            {
-              "nombre": "Los Angeles Kings",
-              "cuota": 2.36
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap",
-          "selecciones": [
-            {
-              "nombre": "Buffalo Sabres -1.5",
-              "cuota": 2.64
-            },
-            {
-              "nombre": "Los Angeles Kings +1.5",
-              "cuota": 1.53
-            }
-          ]
-        },
-        {
-          "mercado": "Total goles",
-          "selecciones": [
-            {
-              "nombre": "Over 6.5",
-              "cuota": 2.04
-            },
-            {
-              "nombre": "Under 6.5",
-              "cuota": 1.84
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Edmonton Oilers vs Anaheim Ducks",
-      "deporte": "Hockey hielo",
-      "competicion": "NHL",
-      "hora": "2026-12-21T00:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Anaheim Ducks",
-              "cuota": 2.28
-            },
-            {
-              "nombre": "Edmonton Oilers",
-              "cuota": 1.7
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap",
-          "selecciones": [
-            {
-              "nombre": "Anaheim Ducks +1.5",
-              "cuota": 1.51
-            },
-            {
-              "nombre": "Edmonton Oilers -1.5",
-              "cuota": 2.72
-            }
-          ]
-        },
-        {
-          "mercado": "Total goles",
-          "selecciones": [
-            {
-              "nombre": "Over 6.5",
-              "cuota": 1.95
-            },
-            {
-              "nombre": "Under 6.5",
-              "cuota": 1.92
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "New Jersey Devils vs Nashville Predators",
-      "deporte": "Hockey hielo",
-      "competicion": "NHL",
-      "hora": "2026-12-21T00:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Nashville Predators",
-              "cuota": 2.36
-            },
-            {
-              "nombre": "New Jersey Devils",
-              "cuota": 1.66
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap",
-          "selecciones": [
-            {
-              "nombre": "Nashville Predators +1.5",
-              "cuota": 1.53
-            },
-            {
-              "nombre": "New Jersey Devils -1.5",
-              "cuota": 2.65
-            }
-          ]
-        },
-        {
-          "mercado": "Total goles",
-          "selecciones": [
-            {
-              "nombre": "Over 6.5",
-              "cuota": 2.03
-            },
-            {
-              "nombre": "Under 6.5",
-              "cuota": 1.85
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "New York Islanders vs New York Rangers",
-      "deporte": "Hockey hielo",
-      "competicion": "NHL",
-      "hora": "2026-12-21T00:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "New York Islanders",
-              "cuota": 1.79
-            },
-            {
-              "nombre": "New York Rangers",
-              "cuota": 2.14
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap",
-          "selecciones": [
-            {
-              "nombre": "New York Islanders -1.5",
-              "cuota": 2.99
-            },
-            {
-              "nombre": "New York Rangers +1.5",
-              "cuota": 1.43
-            }
-          ]
-        },
-        {
-          "mercado": "Total goles",
-          "selecciones": [
-            {
-              "nombre": "Over 6.0",
-              "cuota": 1.96
-            },
-            {
-              "nombre": "Under 6.0",
-              "cuota": 1.91
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nombre": "Colorado Avalanche vs Seattle Kraken",
-      "deporte": "Hockey hielo",
-      "competicion": "NHL",
-      "hora": "2026-12-21T01:10:00Z",
-      "bookmaker": "Pinnacle",
-      "mercados": [
-        {
-          "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "Colorado Avalanche",
-              "cuota": 1.32
-            },
-            {
-              "nombre": "Seattle Kraken",
-              "cuota": 3.71
-            }
-          ]
-        },
-        {
-          "mercado": "Hándicap",
-          "selecciones": [
-            {
-              "nombre": "Colorado Avalanche -1.5",
-              "cuota": 1.83
-            },
-            {
-              "nombre": "Seattle Kraken +1.5",
-              "cuota": 2.06
-            }
-          ]
-        },
-        {
-          "mercado": "Total goles",
-          "selecciones": [
-            {
-              "nombre": "Over 6.5",
-              "cuota": 1.81
-            },
-            {
-              "nombre": "Under 6.5",
-              "cuota": 2.07
             }
           ]
         }
