@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 07:01",
+  "updated_at": "2027-01-01 16:27",
   "total": 6,
   "events": [
     {
@@ -7,23 +7,10 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2027-01-01T22:10:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
-          "selecciones": [
-            {
-              "nombre": "San Antonio Spurs",
-              "cuota": 1.15
-            },
-            {
-              "nombre": "Washington Wizards",
-              "cuota": 6.8
-            }
-          ]
-        },
-        {
-          "mercado": "H2H Lay",
           "selecciones": [
             {
               "nombre": "San Antonio Spurs",
@@ -31,7 +18,33 @@
             },
             {
               "nombre": "Washington Wizards",
-              "cuota": 7.8
+              "cuota": 5.54
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "San Antonio Spurs -12.5",
+              "cuota": 1.94
+            },
+            {
+              "nombre": "Washington Wizards +12.5",
+              "cuota": 1.94
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 218.0",
+              "cuota": 1.93
+            },
+            {
+              "nombre": "Under 218.0",
+              "cuota": 1.94
             }
           ]
         }
@@ -42,31 +55,44 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2027-01-02T00:40:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Detroit Pistons",
-              "cuota": 1.42
+              "cuota": 1.38
             },
             {
               "nombre": "Orlando Magic",
-              "cuota": 3.15
+              "cuota": 3.25
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Detroit Pistons",
-              "cuota": 1.46
+              "nombre": "Detroit Pistons -7.5",
+              "cuota": 1.95
             },
             {
-              "nombre": "Orlando Magic",
-              "cuota": 3.35
+              "nombre": "Orlando Magic +7.5",
+              "cuota": 1.93
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 210.5",
+              "cuota": 1.88
+            },
+            {
+              "nombre": "Under 210.5",
+              "cuota": 1.98
             }
           ]
         }
@@ -77,31 +103,44 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2027-01-02T00:40:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Los Angeles Clippers",
-              "cuota": 3.8
+              "cuota": 4.01
             },
             {
               "nombre": "Toronto Raptors",
-              "cuota": 1.32
+              "cuota": 1.27
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Los Angeles Clippers",
-              "cuota": 4.2
+              "nombre": "Los Angeles Clippers +9.5",
+              "cuota": 1.96
             },
             {
-              "nombre": "Toronto Raptors",
-              "cuota": 1.36
+              "nombre": "Toronto Raptors -9.5",
+              "cuota": 1.93
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 219.5",
+              "cuota": 1.92
+            },
+            {
+              "nombre": "Under 219.5",
+              "cuota": 1.95
             }
           ]
         }
@@ -112,31 +151,44 @@
       "deporte": "Baloncesto",
       "competicion": "NBA",
       "hora": "2027-01-02T01:10:00Z",
-      "bookmaker": "Betfair",
+      "bookmaker": "Pinnacle",
       "mercados": [
         {
           "mercado": "Ganador",
           "selecciones": [
             {
               "nombre": "Milwaukee Bucks",
-              "cuota": 5.6
+              "cuota": 5.84
             },
             {
               "nombre": "Philadelphia 76ers",
-              "cuota": 1.18
+              "cuota": 1.15
             }
           ]
         },
         {
-          "mercado": "H2H Lay",
+          "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Milwaukee Bucks",
-              "cuota": 6.4
+              "nombre": "Milwaukee Bucks +12.5",
+              "cuota": 2.02
             },
             {
-              "nombre": "Philadelphia 76ers",
-              "cuota": 1.22
+              "nombre": "Philadelphia 76ers -12.5",
+              "cuota": 1.87
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 228.0",
+              "cuota": 1.88
+            },
+            {
+              "nombre": "Under 228.0",
+              "cuota": 1.99
             }
           ]
         }
@@ -154,11 +206,11 @@
           "selecciones": [
             {
               "nombre": "Dallas Mavericks",
-              "cuota": 6.99
+              "cuota": 6.29
             },
             {
               "nombre": "Houston Rockets",
-              "cuota": 1.12
+              "cuota": 1.15
             }
           ]
         },
@@ -166,12 +218,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Dallas Mavericks +15.0",
+              "nombre": "Dallas Mavericks +13.5",
               "cuota": 1.93
             },
             {
-              "nombre": "Houston Rockets -15.0",
-              "cuota": 1.96
+              "nombre": "Houston Rockets -13.5",
+              "cuota": 1.97
             }
           ]
         },
@@ -180,11 +232,11 @@
           "selecciones": [
             {
               "nombre": "Over 221.0",
-              "cuota": 1.93
+              "cuota": 1.92
             },
             {
               "nombre": "Under 221.0",
-              "cuota": 1.94
+              "cuota": 1.97
             }
           ]
         }
@@ -202,11 +254,11 @@
           "selecciones": [
             {
               "nombre": "Boston Celtics",
-              "cuota": 1.32
+              "cuota": 1.28
             },
             {
               "nombre": "Utah Jazz",
-              "cuota": 3.62
+              "cuota": 3.88
             }
           ]
         },
@@ -214,12 +266,12 @@
           "mercado": "Hándicap puntos",
           "selecciones": [
             {
-              "nombre": "Boston Celtics -7.5",
-              "cuota": 1.91
+              "nombre": "Boston Celtics -8.5",
+              "cuota": 1.93
             },
             {
-              "nombre": "Utah Jazz +7.5",
-              "cuota": 1.98
+              "nombre": "Utah Jazz +8.5",
+              "cuota": 1.96
             }
           ]
         },
@@ -227,12 +279,12 @@
           "mercado": "Total puntos",
           "selecciones": [
             {
-              "nombre": "Over 224.0",
-              "cuota": 1.89
+              "nombre": "Over 226.5",
+              "cuota": 2.0
             },
             {
-              "nombre": "Under 224.0",
-              "cuota": 1.98
+              "nombre": "Under 226.5",
+              "cuota": 1.87
             }
           ]
         }
