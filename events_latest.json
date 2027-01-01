@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 16:27",
+  "updated_at": "2027-01-01 17:01",
   "total": 6,
   "events": [
     {
@@ -14,11 +14,11 @@
           "selecciones": [
             {
               "nombre": "San Antonio Spurs",
-              "cuota": 1.17
+              "cuota": 1.16
             },
             {
               "nombre": "Washington Wizards",
-              "cuota": 5.54
+              "cuota": 5.55
             }
           ]
         },
@@ -40,11 +40,11 @@
           "selecciones": [
             {
               "nombre": "Over 218.0",
-              "cuota": 1.93
+              "cuota": 1.98
             },
             {
               "nombre": "Under 218.0",
-              "cuota": 1.94
+              "cuota": 1.88
             }
           ]
         }
@@ -110,11 +110,11 @@
           "selecciones": [
             {
               "nombre": "Los Angeles Clippers",
-              "cuota": 4.01
+              "cuota": 4.1
             },
             {
               "nombre": "Toronto Raptors",
-              "cuota": 1.27
+              "cuota": 1.26
             }
           ]
         },
@@ -123,11 +123,11 @@
           "selecciones": [
             {
               "nombre": "Los Angeles Clippers +9.5",
-              "cuota": 1.96
+              "cuota": 2.0
             },
             {
               "nombre": "Toronto Raptors -9.5",
-              "cuota": 1.93
+              "cuota": 1.89
             }
           ]
         },
@@ -136,11 +136,11 @@
           "selecciones": [
             {
               "nombre": "Over 219.5",
-              "cuota": 1.92
+              "cuota": 2.0
             },
             {
               "nombre": "Under 219.5",
-              "cuota": 1.95
+              "cuota": 1.88
             }
           ]
         }
@@ -206,11 +206,11 @@
           "selecciones": [
             {
               "nombre": "Dallas Mavericks",
-              "cuota": 6.29
+              "cuota": 6.41
             },
             {
               "nombre": "Houston Rockets",
-              "cuota": 1.15
+              "cuota": 1.14
             }
           ]
         },
@@ -219,11 +219,11 @@
           "selecciones": [
             {
               "nombre": "Dallas Mavericks +13.5",
-              "cuota": 1.93
+              "cuota": 1.96
             },
             {
               "nombre": "Houston Rockets -13.5",
-              "cuota": 1.97
+              "cuota": 1.94
             }
           ]
         },
@@ -232,11 +232,11 @@
           "selecciones": [
             {
               "nombre": "Over 221.0",
-              "cuota": 1.92
+              "cuota": 1.95
             },
             {
               "nombre": "Under 221.0",
-              "cuota": 1.97
+              "cuota": 1.93
             }
           ]
         }
