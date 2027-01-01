@@ -1,6 +1,242 @@
 {
-  "updated_at": "2026-12-31 17:01",
-  "total": 0,
-  "events": [],
-  "error": "No se pudieron obtener eventos"
+  "updated_at": "2027-01-01 07:01",
+  "total": 6,
+  "events": [
+    {
+      "nombre": "Washington Wizards vs San Antonio Spurs",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2027-01-01T22:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "San Antonio Spurs",
+              "cuota": 1.15
+            },
+            {
+              "nombre": "Washington Wizards",
+              "cuota": 6.8
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "San Antonio Spurs",
+              "cuota": 1.17
+            },
+            {
+              "nombre": "Washington Wizards",
+              "cuota": 7.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Detroit Pistons vs Orlando Magic",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2027-01-02T00:40:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Detroit Pistons",
+              "cuota": 1.42
+            },
+            {
+              "nombre": "Orlando Magic",
+              "cuota": 3.15
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Detroit Pistons",
+              "cuota": 1.46
+            },
+            {
+              "nombre": "Orlando Magic",
+              "cuota": 3.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Toronto Raptors vs Los Angeles Clippers",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2027-01-02T00:40:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Los Angeles Clippers",
+              "cuota": 3.8
+            },
+            {
+              "nombre": "Toronto Raptors",
+              "cuota": 1.32
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Los Angeles Clippers",
+              "cuota": 4.2
+            },
+            {
+              "nombre": "Toronto Raptors",
+              "cuota": 1.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Milwaukee Bucks vs Philadelphia 76ers",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2027-01-02T01:10:00Z",
+      "bookmaker": "Betfair",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Milwaukee Bucks",
+              "cuota": 5.6
+            },
+            {
+              "nombre": "Philadelphia 76ers",
+              "cuota": 1.18
+            }
+          ]
+        },
+        {
+          "mercado": "H2H Lay",
+          "selecciones": [
+            {
+              "nombre": "Milwaukee Bucks",
+              "cuota": 6.4
+            },
+            {
+              "nombre": "Philadelphia 76ers",
+              "cuota": 1.22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Houston Rockets vs Dallas Mavericks",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2027-01-02T01:40:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Dallas Mavericks",
+              "cuota": 6.99
+            },
+            {
+              "nombre": "Houston Rockets",
+              "cuota": 1.12
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Dallas Mavericks +15.0",
+              "cuota": 1.93
+            },
+            {
+              "nombre": "Houston Rockets -15.0",
+              "cuota": 1.96
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 221.0",
+              "cuota": 1.93
+            },
+            {
+              "nombre": "Under 221.0",
+              "cuota": 1.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Utah Jazz vs Boston Celtics",
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "hora": "2027-01-02T02:40:00Z",
+      "bookmaker": "Pinnacle",
+      "mercados": [
+        {
+          "mercado": "Ganador",
+          "selecciones": [
+            {
+              "nombre": "Boston Celtics",
+              "cuota": 1.32
+            },
+            {
+              "nombre": "Utah Jazz",
+              "cuota": 3.62
+            }
+          ]
+        },
+        {
+          "mercado": "Hándicap puntos",
+          "selecciones": [
+            {
+              "nombre": "Boston Celtics -7.5",
+              "cuota": 1.91
+            },
+            {
+              "nombre": "Utah Jazz +7.5",
+              "cuota": 1.98
+            }
+          ]
+        },
+        {
+          "mercado": "Total puntos",
+          "selecciones": [
+            {
+              "nombre": "Over 224.0",
+              "cuota": 1.89
+            },
+            {
+              "nombre": "Under 224.0",
+              "cuota": 1.98
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
